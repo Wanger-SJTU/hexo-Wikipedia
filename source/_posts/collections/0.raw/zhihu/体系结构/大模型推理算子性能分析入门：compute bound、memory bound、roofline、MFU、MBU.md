@@ -34,12 +34,9 @@ $$\max(T_{comm}, T_{calc}) \le T_{kernel} \le T_{comm} + T_{calc}$$
 
 这里：
 
-- 
-$T_{comm}$：通信时间。
-- 
-$T_{calc}$：计算时间。
-- 
-$T_{kernel}$：kernel 最终执行时间。考察“最小执行时间”也就是 
+- $T_{comm}$：通信时间。
+- $T_{calc}$：计算时间。
+- $T_{kernel}$：kernel 最终执行时间。考察“最小执行时间”也就是
 $T_{kernel}$ 最小值，就是要考察 
 $\max(T_{comm}, T_{calc})$ 的值，也就是考察 
 $T_{comm}$ 和 
