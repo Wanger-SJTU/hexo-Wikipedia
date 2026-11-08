@@ -112,12 +112,12 @@ def main() -> None:
         "serve",
         help="Launch the TokenSpeed inference server.",
     )
-    if len(sys.argv) >= 2and sys.argv[1] == "serve":
+    if len(sys.argv) >= 2 and sys.argv[1] == "serve":
         from tokenspeed.runtime.utils.server_args import ServerArgs
         ServerArgs.add_cli_args(serve_parser)
     serve_parser.set_defaults(func=_serve)
     args, extra_args = parser.parse_known_args()
-    if args.command isNone:
+    if args.command is None:
         parser.print_help()
         sys.exit(1)
     args.func(args)
@@ -125,7 +125,7 @@ def main() -> None:
 
 真正的主入口是 Engine。代码注释说明系统由 TokenizerManager、Scheduler 子进程和输出处理链路组成，进程间通过 ZMQ 通信。# 来源：python/tokenspeed/runtime/entrypoints/engine.py
 
-```cpp
+```python
 class Engine(EngineBase):
     """
     The entry point to the inference engine.
@@ -141,7 +141,7 @@ class Engine(EngineBase):
 
 在 Engine.generate 中，用户输入被封装成 GenerateReqInput，再根据是否流式返回进入不同路径。# 来源：python/tokenspeed/runtime/entrypoints/engine.py
 
-```text
+```python
 obj = GenerateReqInput(
     text=prompt,
     input_ids=input_ids,
@@ -160,11 +160,9 @@ obj = GenerateReqInput(
     bootstrap_port=bootstrap_port,
     bootstrap_room=bootstrap_room,
 )
-```
 
 if stream:
 
-```text
     return self.llm.generate_stream(obj)
 else:
     return self.llm.generate(obj)
@@ -176,25 +174,25 @@ else:
 def run(self, coro) -> Any:
     return asyncio.run_coroutine_threadsafe(coro, self._loop).result()
 def generate(self, obj: GenerateReqInput) -> dict:
-    asyncdef _one() -> dict:
+    async def _one() -> dict:
         gen = self.async_llm.generate_request(obj)
-        returnawait gen.__anext__()
+        return await gen.__anext__()
     return self.run(_one())
 def generate_stream(self, obj: GenerateReqInput) -> Iterator[dict]:
     q: queue.Queue[Any] = queue.Queue()
-    asyncdef _drain() -> None:
+    async def _drain() -> None:
         pending_exc: BaseException | None = None
         try:
-            asyncfor item in self.async_llm.generate_request(obj):
+            async for item in self.async_llm.generate_request(obj):
                 q.put(item)
         except BaseException as exc:
             pending_exc = exc
         finally:
-            if pending_exc isnotNone:
+            if pending_exc is not None:
                 q.put(pending_exc)
             q.put(_STREAM_END)
     asyncio.run_coroutine_threadsafe(_drain(), self._loop)
-    whileTrue:
+    while True:
         item = q.get()
         if item is _STREAM_END:
             return
@@ -206,36 +204,32 @@ def generate_stream(self, obj: GenerateReqInput) -> Iterator[dict]:
 这层设计的价值在于：业务侧可以用同步接口，内部仍保持 AsyncLLM 单主干，避免同步/异步双路径导致状态分裂。unsetunset五、请求主路径：从 tokenize 到调度器再回到用户unsetunset
 AsyncLLM 是主进程异步前端，拥有请求接入、请求状态、scheduler IPC 和输出分发循环。生成路径集中在 generate_request：# 来源：python/tokenspeed/runtime/engine/async_llm.py
 
-```text
-asyncdef generate_request(
+```python
+async def generate_request(
     self,
     obj: GenerateReqInput | EmbeddingReqInput,
-```
-
 ):
 
-```text
     created_time = time.time()
     self.auto_create_handle_loop()
     self.input_processor.validate_request(obj)
     obj.normalize_batch_and_arguments()
-    asyncwith self.model_update_lock.reader_lock:
+    async with self.model_update_lock.reader_lock:
         is_single = obj.is_single
         if is_single:
             tokenized_obj = await self._tokenize_one_request(obj)
             self._send_one_request(obj, tokenized_obj, created_time)
-            asyncfor response in self._wait_one_response(obj):
+            async for response in self._wait_one_response(obj):
                 yield response
         else:
-            asyncfor response in self._handle_batch_request(obj, created_time):
+            async for response in self._handle_batch_request(obj, created_time):
                 yield response
-asyncdef _tokenize_one_request(
+async def _tokenize_one_request(
     self,
     obj: GenerateReqInput | EmbeddingReqInput,
-```
-
 ) -> TokenizedGenerateReqInput | TokenizedEmbeddingReqInput:
-    returnawait self.input_processor.tokenize_one_request(obj)
+    return await self.input_processor.tokenize_one_request(obj)
+```
 注意这里的 model_update_lock.reader_lock。它说明 TokenSpeed 把在线权重更新和请求生成纳入同一套并发控制，避免推理过程中模型权重被不安全地切换。
 发送请求给 scheduler 的逻辑如下：# 来源：python/tokenspeed/runtime/engine/async_llm.py
 
@@ -245,11 +239,8 @@ def _send_one_request(
     obj: GenerateReqInput | EmbeddingReqInput,
     tokenized_obj: TokenizedGenerateReqInput | TokenizedEmbeddingReqInput,
     created_time: float | None = None,
-```
-
 ):
 
-```text
     state = ReqState(
         RequestOutputCollector(),
         False,
@@ -281,9 +272,8 @@ TokenSpeed 官方博客特别强调：scheduler 将控制平面与执行平面�
 namespace tokenspeed::fsm {
 using State = std::variant<Bootstrapping, Submitted, Prefetching, PrefetchDone, Aborting, Prefilling, PrefillDone,
                            Decoding, Draining, WritingBack, Retracting, Retracted, Finished>;
-```
-
 }  // namespace tokenspeed::fsm
+```
 这里的 std::variant 很关键。它意味着资源不再是挂在请求对象上的若干可空字段，而是和状态绑定。例如处于 Decoding 的请求拥有 decode 所需 KV allocator 和 req pool index；处于 WritingBack 的请求则持有 device/host node ref，用于保证异步写回期间对应页不会被提前释放。
 调度器每轮生成一个 ExecutionPlan：// 来源：tokenspeed-scheduler/csrc/scheduler/execution_plan.h
 
@@ -309,13 +299,12 @@ private:
 ```
 
 NextExecutionPlan 负责清理已完成请求、跳过正在 cache 操作中的请求，并从可调度候选中生成 forward/cache operation：// 来源：tokenspeed-scheduler/csrc/scheduler/scheduler.cpp
-ExecutionPlan Scheduler::NextExecutionPlan() {
-
 ```cpp
+ExecutionPlan Scheduler::NextExecutionPlan() {
     ExecutionPlan plan;
     std::vector<WriteBackOperation> write_back_ops;
     write_back_ops = std::move(newWriteBackOperation(requests_));
-    std::erase_if(requests_, [](constauto& req """") { return req.second->template Is<fsm::Finished>(); });
+    std::erase_if(requests_, [](const auto& req) { return req.second->template Is<fsm::Finished>(); });
     std::vector<Request*> candidates;
     for (auto& [id, req] : requests_) {
         if (!req->Is<fsm::Draining>() && !req->Is<fsm::Prefetching>() && !req->Is<fsm::Retracting>() &&
@@ -358,7 +347,7 @@ std::vector<std::string> Scheduler::CalcRollingHash(const std::vector<std::int32
     if (host_matched >= static_cast<std::int32_t>(num_pages)) {
         return {};
     }
-    constauto& hashes = result.host.last_node->PageHashes();
+    const auto& hashes = result.host.last_node->PageHashes();
     std::string prior = hashes.empty() ? std::string{} : hashes.back();
     return ComputePagedHashes(
         std::vector<std::span<conststd::int32_t>>(token_pages.begin() + host_matched, token_pages.end()), prior);
@@ -399,10 +388,9 @@ std::variant<Draining, Finished> FinishEvent::apply(ForwardStateT&& state) {
 这段逻辑解释了为什么 TokenSpeed 要把生命周期拆得如此细：在业务语义上，请求已经结束；但在资源语义上，KV 页可能还在异步搬运。如果没有 Draining/WritingBack 这样的状态，cache 复用很容易发生竞态。unsetunset八、MLA KV 布局：为长上下文与 FP8 缓存做结构化折中unsetunset
 TokenSpeed MLA 是官方博客重点强调的核心优化之一。项目单独提供 tokenspeed-mla 包，面向 NVIDIA Blackwell SM100/SM103，支持 MLA prefill、decode，以及 MLA K/V pack + FP8 quantize。
 在 runtime 中，MLA KV pool 根据量化方式分配不同布局：# 来源：python/tokenspeed/runtime/layers/attention/kv_cache/mla.py
+```python
 with memory_saver_adapter.region():
     # The padded page 0 is used for writing dummy outputs from padded tokens.
-
-```text
     if self.quant_method == "per_token_head":
         self.kv_buffer = [
             (
@@ -445,11 +433,8 @@ def set_mla_kv_buffer(
     loc: torch.Tensor,
     cache_k_nope: torch.Tensor,
     cache_k_rope: torch.Tensor,
-```
-
 ):
 
-```text
     layer_id = layer.layer_id
     if self.quant_method == "per_token_head":
         k_lora = cache_k_nope.float()
@@ -481,18 +466,18 @@ def _get_default_backend_name(arch: AttentionArch) -> str:
     platform = current_platform()
     if arch == AttentionArch.MLA:
         if platform.is_blackwell:
-            return"trtllm_mla"
+            return "trtllm_mla"
         if platform.is_hopper:
-            return"flashmla"
-        return"trtllm_mla"
+            return "flashmla"
+        return "trtllm_mla"
     else:
-        return"mha"
+        return "mha"
 def _get_backend_cls(name: str, arch: AttentionArch) -> type[AttentionBackend]:
-    if name isNone:
+    if name is None:
         candidates = [_get_default_backend_name(arch)]
         for candidate in candidates:
             entry = _BACKEND_REGISTRY.get(candidate)
-            if entry isnotNoneand arch in entry[0]:
+            if entry is not None and arch in entry[0]:
                 return entry[1]
         raise ValueError(
             f"No backend supports arch {arch}. Available: {list(_BACKEND_REGISTRY)}"
@@ -501,7 +486,7 @@ def _get_backend_cls(name: str, arch: AttentionArch) -> type[AttentionBackend]:
 
 创建 attention components 时，系统会先 profile 可用 KV cache 页数，再创建 backend 和 pool：# 来源：python/tokenspeed/runtime/layers/attention/registry.py
 
-```text
+```python
 max_total_num_pages = profile_max_num_pages(
     config,
     gpu_id,
@@ -511,9 +496,9 @@ max_total_num_pages = profile_max_num_pages(
     num_layers,
     gpu_memory,
     world_group=server_args.mapping.world_group,
-    draft_attn_config=draft_attn_config if draft_attn_config elseNone,
+    draft_attn_config=draft_attn_config if draft_attn_config else None,
     draft_num_attention_layers=(
-        draft_model_config.num_attention_layers if draft_attn_config elseNone
+        draft_model_config.num_attention_layers if draft_attn_config else None
     ),
     cache_cell_size=profile_cache_cell_size,
 )
@@ -528,9 +513,8 @@ max_num_tokens = _resolve_max_num_tokens(
 官方博客强调 TokenSpeed kernel layer 将 kernel 从核心引擎中分离出来，作为一等模块化子系统。
 tokenspeed-kernel README 也给出了清晰分层：public API → select_kernel → KernelRegistry → 各 op family 下的 Triton、Gluon、CuTe DSL、vendor wrapper、reference 实现。
 Kernel 注册结构如下：# 来源：tokenspeed-kernel/python/tokenspeed_kernel/registry.py
+```python
 @dataclass(frozen=True)
-
-```text
 class KernelSpec:
     """Complete specification of a registered kernel."""
     # Identity
@@ -562,15 +546,12 @@ def select_kernel(
     traits: dict[str, Any] | None = None,
     override: str | None = None,
     expected_kernel_name: str | None = None,
-```
-
 ) -> SelectedKernel:
 
-```text
     platform = platform or current_platform()
     config_entry = _get_config_override(family, mode)
-    if config_entry isnotNone:
-        if override isNone:
+    if config_entry is not None:
+        if override is None:
             if config_entry.name:
                 override = config_entry.name
             elif config_entry.solution:
@@ -583,9 +564,9 @@ def select_kernel(
     cache_key = _make_cache_key(
         family, mode, dtype, platform.arch, objective, features, traits
     )
-    if override isNone:
+    if override is None:
         cached = registry.cache_get(cache_key)
-        if cached isnotNone:
+        if cached is not None:
             return cached
     if override:
         return _resolve_override(registry, family, mode, dtype, override, platform)
@@ -607,8 +588,10 @@ def select_kernel(
 TokenSpeed MLA decode 的关键优化，是把 query-sequence 轴折叠进 head 轴，让 q_seqlen 和 num_heads 共同填满 BMM1 的 M tile。README 中也写到，当 num_heads < 128 且 num_heads * q_seqlen <= 128 时，会启用 fold_sq，改善小 head 数下的 M 维利用率。
 官方博客给出的性能预览称，在典型 decode 工作负载上，这种优化结合其他调优可相对 TensorRT-LLM MLA 接近减半延迟；binary prefill kernel 则使用 NVIDIA internal knobs 对 softmax 实现进行细调，在五类 coding-agent prefill 场景中超过 TensorRT-LLM MLA。需要注意的是，这些数字来自官方性能预览，且当前仓库仍处于 preview 状态。
 
-```text
-MLA decode benchmark 示例：python ./tokenspeed-mla/python/tokenspeed_mla/mla_decode_fp8.py \
+MLA decode benchmark 示例：
+
+```bash
+python ./tokenspeed-mla/python/tokenspeed_mla/mla_decode_fp8.py \
   --batch_size 4 \
   --softmax_scale 0.07216882 \
   --page_size 64 \
