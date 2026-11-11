@@ -3,7 +3,7 @@
   "groups": [
     {
       "name": "0.raw",
-      "count": 2447,
+      "count": 2515,
       "url": "/collections/0.raw/",
       "examples": [
         {
@@ -23,152 +23,6 @@
           "url": "/collections/0.raw/papers/2026-10-30-arxiv-2610.28577-cache-engineering-for-agents/"
         }
       ]
-    },
-    {
-      "name": "wechat",
-      "count": 51,
-      "url": "/collections/wechat/",
-      "examples": [
-        {
-          "title": "资本开支悖论下的投资选择",
-          "url": "/collections/wechat/%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF%E6%82%96%E8%AE%BA%E4%B8%8B%E7%9A%84%E6%8A%95%E8%B5%84%E9%80%89%E6%8B%A9/"
-        },
-        {
-          "title": "关于宏观现金流的一些思考（改变你的认知）",
-          "url": "/collections/wechat/2026-08-07-%E5%85%B3%E4%BA%8E%E5%AE%8F%E8%A7%82%E7%8E%B0%E9%87%91%E6%B5%81%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83-%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E8%AE%A4%E7%9F%A5/"
-        },
-        {
-          "title": "详细分析一下Attention, Sparse or Linear?",
-          "url": "/collections/wechat/%E8%AF%A6%E7%BB%86%E5%88%86%E6%9E%90%E4%B8%80%E4%B8%8BAttention-Sparse-or-Linear/"
-        },
-        {
-          "title": "Better Harnesses, Smaller LLM！CMU 用自动化 Harness 让小模型 Agent 成本骤降 90%",
-          "url": "/collections/wechat/better-harnesses-smaller-llm/"
-        }
-      ]
-    },
-    {
-      "name": "weibo",
-      "count": 6,
-      "url": "/collections/weibo/",
-      "examples": [
-        {
-          "title": "@硅谷王川 的微博",
-          "url": "/collections/weibo/2026-07-07-%E7%A1%85%E8%B0%B7%E7%8E%8B%E5%B7%9D_%E7%BB%93%E6%9E%84%E6%80%A7%E4%BC%98%E5%8A%BF%E4%B8%8E%E5%A4%8D%E5%88%A9/"
-        },
-        {
-          "title": "@ValueatRisk 的微博：投资语录",
-          "url": "/collections/weibo/2026-07-05-%E6%8A%95%E8%B5%84%E8%AF%AD%E5%BD%95-Value_at_Risk/"
-        },
-        {
-          "title": "@Barret李靖 的微博：AI 与生产主体变化",
-          "url": "/collections/weibo/2026-07-06-AI%E4%B8%8E%E7%94%9F%E4%BA%A7%E4%B8%BB%E4%BD%93%E5%8F%98%E5%8C%96-Barret%E6%9D%8E%E9%9D%96/"
-        },
-        {
-          "title": "@崔庆龙 的微博",
-          "url": "/collections/weibo/2026-07-03-%E5%B4%94%E5%BA%86%E9%BE%99_%E4%B8%AD%E5%B9%B4%E5%8D%B1%E6%9C%BA%E4%B8%8E%E4%B8%BB%E7%BA%BF%E4%BB%BB%E5%8A%A1/"
-        }
-      ]
-    },
-    {
-      "name": "blog",
-      "count": 3,
-      "url": "/collections/blog/",
-      "examples": [
-        {
-          "title": "向量量化：如何在压缩向量的同时不丢失关键信息",
-          "url": "/collections/blog/vector-quantization/"
-        },
-        {
-          "title": "Inside the Transformer: The Life of a Token",
-          "url": "/collections/blog/2026-05-27-inside-the-transformer-life-of-a-token/"
-        },
-        {
-          "title": "2026-05-11-sft-rl-opd-distillation",
-          "url": "/collections/blog/2026-05-11-sft-rl-opd-distillation/"
-        }
-      ]
-    },
-    {
-      "name": "github",
-      "count": 2,
-      "url": "/collections/github/",
-      "examples": [
-        {
-          "title": "AI Performance Engineering",
-          "url": "/collections/github/gpu-perf-engineering-resources-raw/"
-        },
-        {
-          "title": "AI Engineering Interview Questions Company Wise",
-          "url": "/collections/github/ai-engineering-interview-questions-company-wise-README/"
-        }
-      ]
-    },
-    {
-      "name": "economy",
-      "count": 1,
-      "url": "/collections/economy/",
-      "examples": [
-        {
-          "title": "In Gold We Trust Report 2026 摘要",
-          "url": "/collections/economy/IGWT-2026-%E6%91%98%E8%A6%81/"
-        }
-      ]
-    },
-    {
-      "name": "lesswrong",
-      "count": 1,
-      "url": "/collections/lesswrong/",
-      "examples": [
-        {
-          "title": "MHC Interp #1: Previous-Token Heads Become Attention Sinks Under Manifold-Constrained Hyper-Connections",
-          "url": "/collections/lesswrong/mhc-interp-1-previous-token-heads-become-attention-sinks/"
-        }
-      ]
-    },
-    {
-      "name": "moondream",
-      "count": 1,
-      "url": "/collections/moondream/",
-      "examples": [
-        {
-          "title": "Popping the GPU Bubble - Moondream Photon 推理引擎优化",
-          "url": "/collections/moondream/popping-the-gpu-bubble/"
-        }
-      ]
-    },
-    {
-      "name": "web",
-      "count": 1,
-      "url": "/collections/web/",
-      "examples": [
-        {
-          "title": "Recursive Language Models (RLMs)",
-          "url": "/collections/web/2026-07-20-recursive-language-models/"
-        }
-      ]
-    },
-    {
-      "name": "x",
-      "count": 1,
-      "url": "/collections/x/",
-      "examples": [
-        {
-          "title": "How to Be Good at Research",
-          "url": "/collections/x/2026-06-10-how-to-be-good-at-research/"
-        }
-      ]
-    },
-    {
-      "name": "xhs",
-      "count": 1,
-      "url": "/collections/xhs/",
-      "examples": [
-        {
-          "title": "🔥为什么DRAM比NAND更难？答案很反直觉",
-          "url": "/collections/xhs/2026-07-11-%F0%9F%94%A5%E4%B8%BA%E4%BB%80%E4%B9%88DRAM%E6%AF%94NAND%E6%9B%B4%E9%9A%BE-%E7%AD%94%E6%A1%88%E5%BE%88%E5%8F%8D%E7%9B%B4%E8%A7%89/"
-        }
-      ]
     }
   ],
   "tree": [
@@ -176,7 +30,7 @@
       "name": "0.raw",
       "path": "0.raw",
       "url": "/collections/0.raw/",
-      "count": 2447,
+      "count": 2515,
       "children": [
         {
           "name": "zhihu",
@@ -566,6 +420,91 @@
           ]
         },
         {
+          "name": "wechat",
+          "path": "0.raw/wechat",
+          "url": "/collections/0.raw/wechat/",
+          "count": 62,
+          "children": [
+            {
+              "name": "2026-05",
+              "path": "0.raw/wechat/2026-05",
+              "url": "/collections/0.raw/wechat/2026-05/",
+              "count": 2,
+              "children": []
+            },
+            {
+              "name": "2026-05-17",
+              "path": "0.raw/wechat/2026-05-17",
+              "url": "/collections/0.raw/wechat/2026-05-17/",
+              "count": 2,
+              "children": []
+            },
+            {
+              "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
+              "path": "0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
+              "url": "/collections/0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-05-12-大模型推理夯实-并行策略图解",
+              "path": "0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解",
+              "url": "/collections/0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-05-25-听话的孩子有屎吃",
+              "path": "0.raw/wechat/2026-05-25-听话的孩子有屎吃",
+              "url": "/collections/0.raw/wechat/2026-05-25-听话的孩子有屎吃/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-05-29-这份报告信息量有点大",
+              "path": "0.raw/wechat/2026-05-29-这份报告信息量有点大",
+              "url": "/collections/0.raw/wechat/2026-05-29-这份报告信息量有点大/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
+              "path": "0.raw/wechat/2026-07-05-老登对AI时代的思考：盛世与先驱",
+              "url": "/collections/0.raw/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+              "path": "0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+              "url": "/collections/0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
+              "path": "0.raw/wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
+              "url": "/collections/0.raw/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-07-06-要做不扫兴的人",
+              "path": "0.raw/wechat/2026-07-06-要做不扫兴的人",
+              "url": "/collections/0.raw/wechat/2026-07-06-要做不扫兴的人/",
+              "count": 1,
+              "children": []
+            },
+            {
+              "name": "2026-07-13-中国人口往何处去2026年版",
+              "path": "0.raw/wechat/2026-07-13-中国人口往何处去2026年版",
+              "url": "/collections/0.raw/wechat/2026-07-13-中国人口往何处去2026年版/",
+              "count": 1,
+              "children": []
+            }
+          ]
+        },
+        {
           "name": "随笔",
           "path": "0.raw/随笔",
           "url": "/collections/0.raw/随笔/",
@@ -697,28 +636,13 @@
           "name": "web",
           "path": "0.raw/web",
           "url": "/collections/0.raw/web/",
-          "count": 11,
+          "count": 12,
           "children": [
             {
               "name": "nist-deepseek-v4-pro",
               "path": "0.raw/web/nist-deepseek-v4-pro",
               "url": "/collections/0.raw/web/nist-deepseek-v4-pro/",
               "count": 1,
-              "children": []
-            }
-          ]
-        },
-        {
-          "name": "wechat",
-          "path": "0.raw/wechat",
-          "url": "/collections/0.raw/wechat/",
-          "count": 11,
-          "children": [
-            {
-              "name": "2026-05-17",
-              "path": "0.raw/wechat/2026-05-17",
-              "url": "/collections/0.raw/wechat/2026-05-17/",
-              "count": 2,
               "children": []
             }
           ]
@@ -731,154 +655,69 @@
           "children": []
         },
         {
+          "name": "weibo",
+          "path": "0.raw/weibo",
+          "url": "/collections/0.raw/weibo/",
+          "count": 6,
+          "children": []
+        },
+        {
+          "name": "blog",
+          "path": "0.raw/blog",
+          "url": "/collections/0.raw/blog/",
+          "count": 3,
+          "children": []
+        },
+        {
           "name": "articles",
           "path": "0.raw/articles",
           "url": "/collections/0.raw/articles/",
           "count": 2,
           "children": []
-        }
-      ]
-    },
-    {
-      "name": "wechat",
-      "path": "wechat",
-      "url": "/collections/wechat/",
-      "count": 51,
-      "children": [
+        },
         {
-          "name": "2026-05",
-          "path": "wechat/2026-05",
-          "url": "/collections/wechat/2026-05/",
+          "name": "github",
+          "path": "0.raw/github",
+          "url": "/collections/0.raw/github/",
           "count": 2,
           "children": []
         },
         {
-          "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
-          "path": "wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
-          "url": "/collections/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
+          "name": "economy",
+          "path": "0.raw/economy",
+          "url": "/collections/0.raw/economy/",
           "count": 1,
           "children": []
         },
         {
-          "name": "2026-05-12-大模型推理夯实-并行策略图解",
-          "path": "wechat/2026-05-12-大模型推理夯实-并行策略图解",
-          "url": "/collections/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
+          "name": "lesswrong",
+          "path": "0.raw/lesswrong",
+          "url": "/collections/0.raw/lesswrong/",
           "count": 1,
           "children": []
         },
         {
-          "name": "2026-05-25-听话的孩子有屎吃",
-          "path": "wechat/2026-05-25-听话的孩子有屎吃",
-          "url": "/collections/wechat/2026-05-25-听话的孩子有屎吃/",
+          "name": "moondream",
+          "path": "0.raw/moondream",
+          "url": "/collections/0.raw/moondream/",
           "count": 1,
           "children": []
         },
         {
-          "name": "2026-05-29-这份报告信息量有点大",
-          "path": "wechat/2026-05-29-这份报告信息量有点大",
-          "url": "/collections/wechat/2026-05-29-这份报告信息量有点大/",
+          "name": "x",
+          "path": "0.raw/x",
+          "url": "/collections/0.raw/x/",
           "count": 1,
           "children": []
         },
         {
-          "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
-          "path": "wechat/2026-07-05-老登对AI时代的思考：盛世与先驱",
-          "url": "/collections/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
-          "count": 1,
-          "children": []
-        },
-        {
-          "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-          "path": "wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-          "url": "/collections/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
-          "count": 1,
-          "children": []
-        },
-        {
-          "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
-          "path": "wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
-          "url": "/collections/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
-          "count": 1,
-          "children": []
-        },
-        {
-          "name": "2026-07-06-要做不扫兴的人",
-          "path": "wechat/2026-07-06-要做不扫兴的人",
-          "url": "/collections/wechat/2026-07-06-要做不扫兴的人/",
-          "count": 1,
-          "children": []
-        },
-        {
-          "name": "2026-07-13-中国人口往何处去2026年版",
-          "path": "wechat/2026-07-13-中国人口往何处去2026年版",
-          "url": "/collections/wechat/2026-07-13-中国人口往何处去2026年版/",
+          "name": "xhs",
+          "path": "0.raw/xhs",
+          "url": "/collections/0.raw/xhs/",
           "count": 1,
           "children": []
         }
       ]
-    },
-    {
-      "name": "weibo",
-      "path": "weibo",
-      "url": "/collections/weibo/",
-      "count": 6,
-      "children": []
-    },
-    {
-      "name": "blog",
-      "path": "blog",
-      "url": "/collections/blog/",
-      "count": 3,
-      "children": []
-    },
-    {
-      "name": "github",
-      "path": "github",
-      "url": "/collections/github/",
-      "count": 2,
-      "children": []
-    },
-    {
-      "name": "economy",
-      "path": "economy",
-      "url": "/collections/economy/",
-      "count": 1,
-      "children": []
-    },
-    {
-      "name": "lesswrong",
-      "path": "lesswrong",
-      "url": "/collections/lesswrong/",
-      "count": 1,
-      "children": []
-    },
-    {
-      "name": "moondream",
-      "path": "moondream",
-      "url": "/collections/moondream/",
-      "count": 1,
-      "children": []
-    },
-    {
-      "name": "web",
-      "path": "web",
-      "url": "/collections/web/",
-      "count": 1,
-      "children": []
-    },
-    {
-      "name": "x",
-      "path": "x",
-      "url": "/collections/x/",
-      "count": 1,
-      "children": []
-    },
-    {
-      "name": "xhs",
-      "path": "xhs",
-      "url": "/collections/xhs/",
-      "count": 1,
-      "children": []
     }
   ],
   "dirs": {
@@ -887,7 +726,7 @@
       "path": "0.raw",
       "route": "0.raw",
       "url": "/collections/0.raw/",
-      "count": 2447,
+      "count": 2515,
       "ancestors": [
         {
           "name": "文档库",
@@ -911,6 +750,11 @@
           "count": 93
         },
         {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/",
+          "count": 62
+        },
+        {
           "name": "随笔",
           "url": "/collections/0.raw/随笔/",
           "count": 62
@@ -928,12 +772,7 @@
         {
           "name": "web",
           "url": "/collections/0.raw/web/",
-          "count": 11
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/0.raw/wechat/",
-          "count": 11
+          "count": 12
         },
         {
           "name": "weread",
@@ -941,9 +780,49 @@
           "count": 7
         },
         {
+          "name": "weibo",
+          "url": "/collections/0.raw/weibo/",
+          "count": 6
+        },
+        {
+          "name": "blog",
+          "url": "/collections/0.raw/blog/",
+          "count": 3
+        },
+        {
           "name": "articles",
           "url": "/collections/0.raw/articles/",
           "count": 2
+        },
+        {
+          "name": "github",
+          "url": "/collections/0.raw/github/",
+          "count": 2
+        },
+        {
+          "name": "economy",
+          "url": "/collections/0.raw/economy/",
+          "count": 1
+        },
+        {
+          "name": "lesswrong",
+          "url": "/collections/0.raw/lesswrong/",
+          "count": 1
+        },
+        {
+          "name": "moondream",
+          "url": "/collections/0.raw/moondream/",
+          "count": 1
+        },
+        {
+          "name": "x",
+          "url": "/collections/0.raw/x/",
+          "count": 1
+        },
+        {
+          "name": "xhs",
+          "url": "/collections/0.raw/xhs/",
+          "count": 1
         }
       ],
       "docs": [
@@ -14052,6 +13931,656 @@
         }
       ]
     },
+    "0.raw/wechat": {
+      "name": "wechat",
+      "path": "0.raw/wechat",
+      "route": "0.raw/wechat",
+      "url": "/collections/0.raw/wechat/",
+      "count": 62,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        }
+      ],
+      "children": [
+        {
+          "name": "2026-05",
+          "url": "/collections/0.raw/wechat/2026-05/",
+          "count": 2
+        },
+        {
+          "name": "2026-05-17",
+          "url": "/collections/0.raw/wechat/2026-05-17/",
+          "count": 2
+        },
+        {
+          "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
+          "url": "/collections/0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
+          "count": 1
+        },
+        {
+          "name": "2026-05-12-大模型推理夯实-并行策略图解",
+          "url": "/collections/0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
+          "count": 1
+        },
+        {
+          "name": "2026-05-25-听话的孩子有屎吃",
+          "url": "/collections/0.raw/wechat/2026-05-25-听话的孩子有屎吃/",
+          "count": 1
+        },
+        {
+          "name": "2026-05-29-这份报告信息量有点大",
+          "url": "/collections/0.raw/wechat/2026-05-29-这份报告信息量有点大/",
+          "count": 1
+        },
+        {
+          "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
+          "url": "/collections/0.raw/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
+          "count": 1
+        },
+        {
+          "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+          "url": "/collections/0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
+          "count": 1
+        },
+        {
+          "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
+          "url": "/collections/0.raw/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
+          "count": 1
+        },
+        {
+          "name": "2026-07-06-要做不扫兴的人",
+          "url": "/collections/0.raw/wechat/2026-07-06-要做不扫兴的人/",
+          "count": 1
+        },
+        {
+          "name": "2026-07-13-中国人口往何处去2026年版",
+          "url": "/collections/0.raw/wechat/2026-07-13-中国人口往何处去2026年版/",
+          "count": 1
+        }
+      ],
+      "docs": [
+        {
+          "title": "资本开支悖论下的投资选择",
+          "url": "/collections/wechat/%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF%E6%82%96%E8%AE%BA%E4%B8%8B%E7%9A%84%E6%8A%95%E8%B5%84%E9%80%89%E6%8B%A9/",
+          "date": "2026-08-08"
+        },
+        {
+          "title": "关于宏观现金流的一些思考（改变你的认知）",
+          "url": "/collections/wechat/2026-08-07-%E5%85%B3%E4%BA%8E%E5%AE%8F%E8%A7%82%E7%8E%B0%E9%87%91%E6%B5%81%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83-%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E8%AE%A4%E7%9F%A5/",
+          "date": "2026-08-07"
+        },
+        {
+          "title": "详细分析一下Attention, Sparse or Linear?",
+          "url": "/collections/wechat/%E8%AF%A6%E7%BB%86%E5%88%86%E6%9E%90%E4%B8%80%E4%B8%8BAttention-Sparse-or-Linear/",
+          "date": "2026-07-31"
+        },
+        {
+          "title": "Better Harnesses, Smaller LLM！CMU 用自动化 Harness 让小模型 Agent 成本骤降 90%",
+          "url": "/collections/wechat/better-harnesses-smaller-llm/",
+          "date": "2026-07-24"
+        },
+        {
+          "title": "现在，48GB Mac 也能运行 122B 模型！腾讯优图 Palm-Infra：用图执行、W4 量化与 SSD 专家缓存，重写端侧大模型推理边界",
+          "url": "/collections/wechat/2026-07-23-Palm-Infra-48GB-Mac%E8%BF%90%E8%A1%8C122B%E6%A8%A1%E5%9E%8B/",
+          "date": "2026-07-23"
+        },
+        {
+          "title": "draft model 怎么训练、DSpark 如何做动态 verify？从 EAGLE 到 DSpark，拆解最新的推测解码技术",
+          "url": "/collections/wechat/2026-07-23-%E6%8E%A8%E6%B5%8B%E8%A7%A3%E7%A0%81%E6%8A%80%E6%9C%AF-%E4%BB%8EEAGLE%E5%88%B0DSpark/",
+          "date": "2026-07-23"
+        },
+        {
+          "title": "浅谈 AI 编译器趋势：从更快的 kernel 到重新定义执行边界",
+          "url": "/collections/wechat/2026-07-18-%E6%B5%85%E8%B0%88AI%E7%BC%96%E8%AF%91%E5%99%A8%E8%B6%8B%E5%8A%BF-%E4%BB%8E%E6%9B%B4%E5%BF%AB%E7%9A%84kernel%E5%88%B0%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%89%E6%89%A7%E8%A1%8C%E8%BE%B9%E7%95%8C/",
+          "date": "2026-07-18"
+        },
+        {
+          "title": "无 GPU 也能玩转 CuTe！tensor-layouts：一份纯 Python 的 CuTe 代数实现，让 GPU 张量布局变成可读、可玩、可视",
+          "url": "/collections/wechat/2026-07-14-%E6%97%A0-GPU-%E4%B9%9F%E8%83%BD%E7%8E%A9%E8%BD%AC-CuTe-tensor-layouts-%E4%B8%80%E4%BB%BD%E7%BA%AF-Python-%E7%9A%84-CuTe-%E4%BB%A3%E6%95%B0%E5%AE%9E%E7%8E%B0%2C%E8%AE%A9-GPU/",
+          "date": "2026-07-14"
+        },
+        {
+          "title": "赌注和劳累",
+          "url": "/collections/wechat/%E8%B5%8C%E6%B3%A8%E5%92%8C%E5%8A%B3%E7%B4%AF/",
+          "date": "2026-07-10"
+        },
+        {
+          "title": "推测解码技术演进",
+          "url": "/collections/wechat/%E6%8E%A8%E6%B5%8B%E8%A7%A3%E7%A0%81%E6%8A%80%E6%9C%AF%E6%BC%94%E8%BF%9B-Medusa%E5%88%B0JetSpec/",
+          "date": "2026-07-10"
+        },
+        {
+          "title": "一文看懂什么是HBM / HIGH BANDWIDTH MEMORY",
+          "url": "/collections/wechat/2026-07-07-%E4%B8%80%E6%96%87%E7%9C%8B%E6%87%82%E4%BB%80%E4%B9%88%E6%98%AFHBM/",
+          "date": "2026-07-07"
+        },
+        {
+          "title": "迈向AI Native：技术团队的范式跃迁与组织进化",
+          "url": "/collections/wechat/2025-07-04-%E8%BF%88%E5%90%91AI-Native-%E6%8A%80%E6%9C%AF%E5%9B%A2%E9%98%9F%E7%9A%84%E8%8C%83%E5%BC%8F%E8%B7%83%E8%BF%81%E4%B8%8E%E7%BB%84%E7%BB%87%E8%BF%9B%E5%8C%96/",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "OpenURMA 论文阅读：把 RDMA 的 PCIe 往返改成片上总线访问",
+          "url": "/collections/wechat/2026-06-30-OpenURMA%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB%E6%8A%8ARDMA%E7%9A%84PCIe%E5%BE%80%E8%BF%94%E6%94%B9%E6%88%90%E7%89%87%E4%B8%8A%E6%80%BB%E7%BA%BF%E8%AE%BF%E9%97%AE/",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "AI Infra 早报｜DSA 跨引擎共振：稀疏注意力进入省算力阶段，MX 量化接受精度验收",
+          "url": "/collections/wechat/2026-07-04-AI-Infra-%E6%97%A9%E6%8A%A5DSA-%E8%B7%A8%E5%BC%95%E6%93%8E%E5%85%B1%E6%8C%AF%E7%A8%80%E7%96%8F%E6%B3%A8%E6%84%8F%E5%8A%9B%E8%BF%9B%E5%85%A5%E7%9C%81%E7%AE%97%E5%8A%9B%E9%98%B6%E6%AE%B5MX-%E9%87%8F%E5%8C%96%E6%8E%A5%E5%8F%97%E7%B2%BE%E5%BA%A6%E9%AA%8C%E6%94%B6/",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "深入理解大模型底层：分词器、词向量与词向量矩阵",
+          "url": "/collections/wechat/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%95%E5%B1%82-%E5%88%86%E8%AF%8D%E5%99%A8-%E8%AF%8D%E5%90%91%E9%87%8F%E4%B8%8E%E8%AF%8D%E5%90%91%E9%87%8F%E7%9F%A9%E9%98%B5/",
+          "date": "2026-07-02"
+        },
+        {
+          "title": "AMD新款自适应SoC：摒弃HBM，转向LPDDR",
+          "url": "/collections/wechat/AMD%E6%96%B0%E6%AC%BE%E8%87%AA%E9%80%82%E5%BA%94SoC-%E6%91%92%E5%BC%83HBM-%E8%BD%AC%E5%90%91LPDDR/",
+          "date": "2026-07-02"
+        },
+        {
+          "title": "债务型经济与现金流困境",
+          "url": "/collections/wechat/2026-07-01-debt-economy-cashflow/",
+          "date": "2026-07-01"
+        },
+        {
+          "title": "OpenURMA 深度解读：Unified Bus 的 clean-room 实现与远端内存访问成本拆解",
+          "url": "/collections/wechat/2026-07-01-openurma-unifiedbus-reading/",
+          "date": "2026-07-01"
+        },
+        {
+          "title": "AI 的下一个风口——端侧智能",
+          "url": "/collections/wechat/2026-06-21-AI%E7%9A%84%E4%B8%8B%E4%B8%80%E4%B8%AA%E9%A3%8E%E5%8F%A3%E7%AB%AF%E4%BE%A7%E6%99%BA%E8%83%BD/",
+          "date": "2026-06-21"
+        },
+        {
+          "title": "LLW DRAM：智能手机即将迎来轻量化HBM",
+          "url": "/collections/wechat/LLW-DRAM-%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A5%E8%BD%BB%E9%87%8F%E5%8C%96HBM/",
+          "date": "2026-06-16"
+        },
+        {
+          "title": "主流Agent Harness实现对比——Memory篇",
+          "url": "/collections/wechat/2026-06-03-agent-harness-memory-comparison/",
+          "date": "2026-06-03"
+        },
+        {
+          "title": "不跑训练就能算出 MFU！摩尔线程静态分析引擎SimuMax，把 TP/PP/EP/CP 全装进了几千行 Python",
+          "url": "/collections/wechat/2026-06-02-SimuMax%E9%9D%99%E6%80%81%E5%88%86%E6%9E%90%E5%BC%95%E6%93%8E/",
+          "date": "2026-06-02"
+        },
+        {
+          "title": "Compute MFU Without Running Training! Moore Threads' Static Analysis Engine SimuMax: Packing TP/PP/EP/CP into a Few Thousand Lines of Python",
+          "url": "/collections/wechat/2026-06-02-SimuMax-static-analysis-engine/",
+          "date": "2026-06-02"
+        },
+        {
+          "title": "拆解智元：一台机器人，三份收入，一张资本网",
+          "url": "/collections/wechat/2026-05-31-%E6%8B%86%E8%A7%A3%E6%99%BA%E5%85%83-%E4%B8%80%E5%8F%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%89%E4%BB%BD%E6%94%B6%E5%85%A5%E4%B8%80%E5%BC%A0%E8%B5%84%E6%9C%AC%E7%BD%91/",
+          "date": "2026-05-31"
+        },
+        {
+          "title": "Reasonix 源码分析：为缓存命中而生的 Agent Loop",
+          "url": "/collections/wechat/2026-05-31-reasonix-source-code-analysis/",
+          "date": "2026-05-31"
+        },
+        {
+          "title": "培风客 - 生成式AI投资与技术周期",
+          "url": "/collections/wechat/2026-05-30-peifengke-gai-investment/",
+          "date": "2026-05-30"
+        },
+        {
+          "title": "Harness 的尽头不是缰绳，是镜子：AI 时代最沉默的那场革命",
+          "url": "/collections/wechat/2026-05-28-Harness%E7%9A%84%E5%B0%BD%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%BC%B0%E7%BB%B3%E6%98%AF%E9%95%9C%E5%AD%90/",
+          "date": "2026-05-28"
+        },
+        {
+          "title": "浅析PCIe掉电时序12V、PERST#与REFCLK",
+          "url": "/collections/wechat/2026-05-19-%E6%B5%85%E6%9E%90PCIe%E6%8E%89%E7%94%B5%E6%97%B6%E5%BA%8F/",
+          "date": "2026-05-19"
+        },
+        {
+          "title": "LLM近期重大架构进化一览：从Gemma 4到DeepSeek V4",
+          "url": "/collections/wechat/2026-05-19-LLM%E8%BF%91%E6%9C%9F%E9%87%8D%E5%A4%A7%E6%9E%B6%E6%9E%84%E8%BF%9B%E5%8C%96%E4%B8%80%E8%A7%88-%E4%BB%8EGemma-4%E5%88%B0DeepSeek-V4/",
+          "date": "2026-05-19"
+        },
+        {
+          "title": "答读者问：个人投资者如何学习选择主动权益基金？",
+          "url": "/collections/wechat/2026-05-09-%E7%AD%94%E8%AF%BB%E8%80%85%E9%97%AE%E4%B8%AA%E4%BA%BA%E6%8A%95%E8%B5%84%E8%80%85%E5%A6%82%E4%BD%95%E5%AD%A6%E4%B9%A0%E9%80%89%E6%8B%A9%E4%B8%BB%E5%8A%A8%E6%9D%83%E7%9B%8A%E5%9F%BA%E9%87%91/",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "未知标题",
+          "url": "/collections/wechat/2026-05-09-%E6%9C%AA%E7%9F%A5%E6%A0%87%E9%A2%98/",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "抖音动态体验优化实践与思考",
+          "url": "/collections/wechat/2026-05-09-%E6%8A%96%E9%9F%B3%E5%8A%A8%E6%80%81%E4%BD%93%E9%AA%8C%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5%E4%B8%8E%E6%80%9D%E8%80%83/",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "抖音动态体验优化实践与思考",
+          "url": "/collections/wechat/2026-05-09-%E6%8A%96%E9%9F%B3%E5%8A%A8%E6%80%81%E4%BD%93%E9%AA%8C%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5%E4%B8%8E%E6%80%9D%E8%80%83_1/",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "Weixin Official Accounts Platform",
+          "url": "/collections/wechat/2026-05-08-WeixinOfficialAccountsPlatform/",
+          "date": "2026-05-08"
+        },
+        {
+          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
+          "url": "/collections/wechat/2026-05-08-TokenSpeed-LLM%E6%8E%A8%E7%90%86%E6%B5%81%E6%B0%B4%E7%BA%BF/",
+          "date": "2026-05-08"
+        },
+        {
+          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
+          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2/",
+          "date": "2026-05-08"
+        },
+        {
+          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
+          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2_1/",
+          "date": "2026-05-08"
+        },
+        {
+          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
+          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2_2/",
+          "date": "2026-05-08"
+        },
+        {
+          "title": "AI 时代下的“认知投降”",
+          "url": "/collections/wechat/2026-05-07-AI-%E6%97%B6%E4%BB%A3%E4%B8%8B%E7%9A%84-%E8%AE%A4%E7%9F%A5%E6%8A%95%E9%99%8D/",
+          "date": "2026-05-07"
+        },
+        {
+          "title": "你用AI效率翻倍了，为什么团队还是慢如蜗牛？｜AI Native 组织的7个核心洞察",
+          "url": "/collections/0.raw/wechat/2026-05-05-ai-native-org/",
+          "date": "2026-05-05"
+        },
+        {
+          "title": "DeepSeek做大→Mega MoE，Tri Dao团队加快→SonicMoE",
+          "url": "/collections/0.raw/wechat/2026-05-05-mega-moe-sonicmoe/",
+          "date": "2026-05-05"
+        },
+        {
+          "title": "AI比真人更贵，为何企业仍疯狂投入？",
+          "url": "/collections/0.raw/wechat/2026-05-01-AI%E6%AF%94%E7%9C%9F%E4%BA%BA%E6%9B%B4%E8%B4%B5%E4%B8%BA%E4%BD%95%E4%BC%81%E4%B8%9A%E4%BB%8D%E7%96%AF%E7%8B%82%E6%8A%95%E5%85%A5/",
+          "date": "2026-05-01"
+        },
+        {
+          "title": "苹果新论文发出惊人一问：What do your logits know?",
+          "url": "/collections/0.raw/wechat/%E8%8B%B9%E6%9E%9C%E6%96%B0%E8%AE%BA%E6%96%87%E5%8F%91%E5%87%BA%E6%83%8A%E4%BA%BA%E4%B8%80%E9%97%AE-What-do-your-logits-know/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "每个员工用上 AI Agent，不等于你的组织 AI-Native 了——一个被严重低估的「组织代差」",
+          "url": "/collections/0.raw/wechat/%E6%AF%8F%E4%B8%AA%E5%91%98%E5%B7%A5%E7%94%A8%E4%B8%8A-AI-Agent%2C%E4%B8%8D%E7%AD%89%E4%BA%8E%E4%BD%A0%E7%9A%84%E7%BB%84%E7%BB%87-AI-Native-%E4%BA%86%E2%80%94%E2%80%94%E4%B8%80%E4%B8%AA%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E7%BB%84%E7%BB%87%E4%BB%A3%E5%B7%AE%E3%80%8D/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "DeepGEMM #304浅析：Mega MoE、FP4 Indexer 与全面架构升级",
+          "url": "/collections/0.raw/wechat/DeepGEMM-304%E6%B5%85%E6%9E%90Mega-MoEFP4-Indexer-%E4%B8%8E%E5%85%A8%E9%9D%A2%E6%9E%B6%E6%9E%84%E5%8D%87%E7%BA%A7/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "ACL 2026 | LCA：DeepSeek 长文本加速神器，90% KV 缓存缩减 + 2.5 倍推理提速",
+          "url": "/collections/0.raw/wechat/2026-04-29-lca-deepseek-long-text-acceleration/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "图解DeepSeek V4：详细计算流程解析",
+          "url": "/collections/wechat/2026-04-27-tujie-deepseek-v4/",
+          "date": "2026-04-27"
+        },
+        {
+          "title": "Weixin Official Accounts Platform",
+          "url": "/collections/0.raw/wechat/Weixin-Official-Accounts-Platform/",
+          "date": "2026-04-14"
+        },
+        {
+          "title": "Claude Mythos泄露草稿深度解读",
+          "url": "/collections/0.raw/wechat/claude-mythos-leak-analysis/",
+          "date": "2026-04-04"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05": {
+      "name": "2026-05",
+      "path": "0.raw/wechat/2026-05",
+      "route": "0.raw/wechat/2026-05",
+      "url": "/collections/0.raw/wechat/2026-05/",
+      "count": 2,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "答读者问：个人投资者如何学习选择主动权益基金？",
+          "url": "/collections/wechat/2026-05/2026-05-20-%E4%B8%AA%E4%BA%BA%E6%8A%95%E8%B5%84%E8%80%85%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9%E4%B8%BB%E5%8A%A8%E6%9D%83%E7%9B%8A%E5%9F%BA%E9%87%91/",
+          "date": "2026-05-20"
+        },
+        {
+          "title": "用苹果 M5 Max 跑大模型真的省钱吗？",
+          "url": "/collections/wechat/2026-05/2026-05-20-%E7%94%A8%E8%8B%B9%E6%9E%9CM5-Max%E8%B7%91%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9C%9F%E7%9A%84%E7%9C%81%E9%92%B1%E5%90%97/",
+          "date": "2026-05-20"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05-17": {
+      "name": "2026-05-17",
+      "path": "0.raw/wechat/2026-05-17",
+      "route": "0.raw/wechat/2026-05-17",
+      "url": "/collections/0.raw/wechat/2026-05-17/",
+      "count": 2,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "前Google TPU架构师访谈：从批大小经济学到MoE物理布局",
+          "url": "/collections/0.raw/wechat/2026-05-17/%E5%89%8DGoogle-TPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%AE%BF%E8%B0%88-%E6%89%B9%E5%A4%A7%E5%B0%8F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%88%B0MoE%E7%89%A9%E7%90%86%E5%B8%83%E5%B1%80/",
+          "date": "2026-05-17"
+        },
+        {
+          "title": "reiner-pope-full",
+          "url": "/collections/0.raw/wechat/2026-05-17/reiner-pope-full/",
+          "date": "2026-05-17"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法": {
+      "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
+      "path": "0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
+      "route": "0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
+      "url": "/collections/0.raw/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "了解下 FlashInfer SKILLS 写法",
+          "url": "/collections/wechat/2026-05-12-%E4%BA%86%E8%A7%A3%E4%B8%8B-FlashInfer-SKILLS-%E5%86%99%E6%B3%95/2026-05-12-%E4%BA%86%E8%A7%A3%E4%B8%8B-FlashInfer-SKILLS-%E5%86%99%E6%B3%95/",
+          "date": "2026-05-12"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解": {
+      "name": "2026-05-12-大模型推理夯实-并行策略图解",
+      "path": "0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解",
+      "route": "0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解",
+      "url": "/collections/0.raw/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "大模型推理夯实：并行策略图解",
+          "url": "/collections/wechat/2026-05-12-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%A4%AF%E5%AE%9E-%E5%B9%B6%E8%A1%8C%E7%AD%96%E7%95%A5%E5%9B%BE%E8%A7%A3/2026-05-12-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%A4%AF%E5%AE%9E-%E5%B9%B6%E8%A1%8C%E7%AD%96%E7%95%A5%E5%9B%BE%E8%A7%A3/",
+          "date": "2026-05-12"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05-25-听话的孩子有屎吃": {
+      "name": "2026-05-25-听话的孩子有屎吃",
+      "path": "0.raw/wechat/2026-05-25-听话的孩子有屎吃",
+      "route": "0.raw/wechat/2026-05-25-听话的孩子有屎吃",
+      "url": "/collections/0.raw/wechat/2026-05-25-听话的孩子有屎吃/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "听话的孩子有屎吃",
+          "url": "/collections/wechat/2026-05-25-%E5%90%AC%E8%AF%9D%E7%9A%84%E5%AD%A9%E5%AD%90%E6%9C%89%E5%B1%8E%E5%90%83/index/",
+          "date": "2026-05-25"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-05-29-这份报告信息量有点大": {
+      "name": "2026-05-29-这份报告信息量有点大",
+      "path": "0.raw/wechat/2026-05-29-这份报告信息量有点大",
+      "route": "0.raw/wechat/2026-05-29-这份报告信息量有点大",
+      "url": "/collections/0.raw/wechat/2026-05-29-这份报告信息量有点大/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "这份报告信息量有点大",
+          "url": "/collections/wechat/2026-05-29-%E8%BF%99%E4%BB%BD%E6%8A%A5%E5%91%8A%E4%BF%A1%E6%81%AF%E9%87%8F%E6%9C%89%E7%82%B9%E5%A4%A7/index/",
+          "date": "2026-05-29"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-07-05-老登对AI时代的思考：盛世与先驱": {
+      "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
+      "path": "0.raw/wechat/2026-07-05-老登对AI时代的思考：盛世与先驱",
+      "route": "0.raw/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱",
+      "url": "/collections/0.raw/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "老登对AI时代的思考：盛世与先驱",
+          "url": "/collections/wechat/2026-07-05-%E8%80%81%E7%99%BB%E5%AF%B9AI%E6%97%B6%E4%BB%A3%E7%9A%84%E6%80%9D%E8%80%83-%E7%9B%9B%E4%B8%96%E4%B8%8E%E5%85%88%E9%A9%B1/index/",
+          "date": "2026-07-05"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机": {
+      "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+      "path": "0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+      "route": "0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
+      "url": "/collections/0.raw/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "AI芯片的下一个五年（四）：CPU，存储，网卡和交换机",
+          "url": "/collections/wechat/2026-07-06-AI%E8%8A%AF%E7%89%87%E7%9A%84%E4%B8%8B%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E5%9B%9B-CPU%E5%AD%98%E5%82%A8%E7%BD%91%E5%8D%A1%E4%BA%A4%E6%8D%A2%E6%9C%BA/index/",
+          "date": "2026-07-06"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！": {
+      "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
+      "path": "0.raw/wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
+      "route": "0.raw/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027",
+      "url": "/collections/0.raw/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "存储寡头游说白宫背后：短缺要扛到2027！",
+          "url": "/collections/wechat/2026-07-06-%E5%AD%98%E5%82%A8%E5%AF%A1%E5%A4%B4%E6%B8%B8%E8%AF%B4%E7%99%BD%E5%AE%AB%E8%83%8C%E5%90%8E-%E7%9F%AD%E7%BC%BA%E8%A6%81%E6%89%9B%E5%88%B02027/index/",
+          "date": "2026-07-06"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-07-06-要做不扫兴的人": {
+      "name": "2026-07-06-要做不扫兴的人",
+      "path": "0.raw/wechat/2026-07-06-要做不扫兴的人",
+      "route": "0.raw/wechat/2026-07-06-要做不扫兴的人",
+      "url": "/collections/0.raw/wechat/2026-07-06-要做不扫兴的人/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "要做不扫兴的人",
+          "url": "/collections/wechat/2026-07-06-%E8%A6%81%E5%81%9A%E4%B8%8D%E6%89%AB%E5%85%B4%E7%9A%84%E4%BA%BA/index/",
+          "date": "2026-07-06"
+        }
+      ]
+    },
+    "0.raw/wechat/2026-07-13-中国人口往何处去2026年版": {
+      "name": "2026-07-13-中国人口往何处去2026年版",
+      "path": "0.raw/wechat/2026-07-13-中国人口往何处去2026年版",
+      "route": "0.raw/wechat/2026-07-13-中国人口往何处去2026年版",
+      "url": "/collections/0.raw/wechat/2026-07-13-中国人口往何处去2026年版/",
+      "count": 1,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        },
+        {
+          "name": "wechat",
+          "url": "/collections/0.raw/wechat/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "中国人口往何处去？（2026年版）",
+          "url": "/collections/wechat/2026-07-13-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%8F%A3%E5%BE%80%E4%BD%95%E5%A4%84%E5%8E%BB2026%E5%B9%B4%E7%89%88/index/",
+          "date": "2026-07-13"
+        }
+      ]
+    },
     "0.raw/随笔": {
       "name": "随笔",
       "path": "0.raw/随笔",
@@ -15103,7 +15632,7 @@
       "path": "0.raw/web",
       "route": "0.raw/web",
       "url": "/collections/0.raw/web/",
-      "count": 11,
+      "count": 12,
       "ancestors": [
         {
           "name": "文档库",
@@ -15122,6 +15651,11 @@
         }
       ],
       "docs": [
+        {
+          "title": "Recursive Language Models (RLMs)",
+          "url": "/collections/web/2026-07-20-recursive-language-models/",
+          "date": "2026-07-20"
+        },
         {
           "title": "Knowledge is the new representation / 知识即新的表征",
           "url": "/collections/0.raw/web/Knowledge-is-the-new-representation-hwjiang1510/",
@@ -15203,111 +15737,6 @@
         }
       ]
     },
-    "0.raw/wechat": {
-      "name": "wechat",
-      "path": "0.raw/wechat",
-      "route": "0.raw/wechat",
-      "url": "/collections/0.raw/wechat/",
-      "count": 11,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "0.raw",
-          "url": "/collections/0.raw/"
-        }
-      ],
-      "children": [
-        {
-          "name": "2026-05-17",
-          "url": "/collections/0.raw/wechat/2026-05-17/",
-          "count": 2
-        }
-      ],
-      "docs": [
-        {
-          "title": "你用AI效率翻倍了，为什么团队还是慢如蜗牛？｜AI Native 组织的7个核心洞察",
-          "url": "/collections/0.raw/wechat/2026-05-05-ai-native-org/",
-          "date": "2026-05-05"
-        },
-        {
-          "title": "DeepSeek做大→Mega MoE，Tri Dao团队加快→SonicMoE",
-          "url": "/collections/0.raw/wechat/2026-05-05-mega-moe-sonicmoe/",
-          "date": "2026-05-05"
-        },
-        {
-          "title": "AI比真人更贵，为何企业仍疯狂投入？",
-          "url": "/collections/0.raw/wechat/2026-05-01-AI%E6%AF%94%E7%9C%9F%E4%BA%BA%E6%9B%B4%E8%B4%B5%E4%B8%BA%E4%BD%95%E4%BC%81%E4%B8%9A%E4%BB%8D%E7%96%AF%E7%8B%82%E6%8A%95%E5%85%A5/",
-          "date": "2026-05-01"
-        },
-        {
-          "title": "苹果新论文发出惊人一问：What do your logits know?",
-          "url": "/collections/0.raw/wechat/%E8%8B%B9%E6%9E%9C%E6%96%B0%E8%AE%BA%E6%96%87%E5%8F%91%E5%87%BA%E6%83%8A%E4%BA%BA%E4%B8%80%E9%97%AE-What-do-your-logits-know/",
-          "date": "2026-04-29"
-        },
-        {
-          "title": "每个员工用上 AI Agent，不等于你的组织 AI-Native 了——一个被严重低估的「组织代差」",
-          "url": "/collections/0.raw/wechat/%E6%AF%8F%E4%B8%AA%E5%91%98%E5%B7%A5%E7%94%A8%E4%B8%8A-AI-Agent%2C%E4%B8%8D%E7%AD%89%E4%BA%8E%E4%BD%A0%E7%9A%84%E7%BB%84%E7%BB%87-AI-Native-%E4%BA%86%E2%80%94%E2%80%94%E4%B8%80%E4%B8%AA%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E7%9A%84%E3%80%8C%E7%BB%84%E7%BB%87%E4%BB%A3%E5%B7%AE%E3%80%8D/",
-          "date": "2026-04-29"
-        },
-        {
-          "title": "DeepGEMM #304浅析：Mega MoE、FP4 Indexer 与全面架构升级",
-          "url": "/collections/0.raw/wechat/DeepGEMM-304%E6%B5%85%E6%9E%90Mega-MoEFP4-Indexer-%E4%B8%8E%E5%85%A8%E9%9D%A2%E6%9E%B6%E6%9E%84%E5%8D%87%E7%BA%A7/",
-          "date": "2026-04-29"
-        },
-        {
-          "title": "ACL 2026 | LCA：DeepSeek 长文本加速神器，90% KV 缓存缩减 + 2.5 倍推理提速",
-          "url": "/collections/0.raw/wechat/2026-04-29-lca-deepseek-long-text-acceleration/",
-          "date": "2026-04-29"
-        },
-        {
-          "title": "Weixin Official Accounts Platform",
-          "url": "/collections/0.raw/wechat/Weixin-Official-Accounts-Platform/",
-          "date": "2026-04-14"
-        },
-        {
-          "title": "Claude Mythos泄露草稿深度解读",
-          "url": "/collections/0.raw/wechat/claude-mythos-leak-analysis/",
-          "date": "2026-04-04"
-        }
-      ]
-    },
-    "0.raw/wechat/2026-05-17": {
-      "name": "2026-05-17",
-      "path": "0.raw/wechat/2026-05-17",
-      "route": "0.raw/wechat/2026-05-17",
-      "url": "/collections/0.raw/wechat/2026-05-17/",
-      "count": 2,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "0.raw",
-          "url": "/collections/0.raw/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/0.raw/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "前Google TPU架构师访谈：从批大小经济学到MoE物理布局",
-          "url": "/collections/0.raw/wechat/2026-05-17/%E5%89%8DGoogle-TPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%AE%BF%E8%B0%88-%E6%89%B9%E5%A4%A7%E5%B0%8F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%88%B0MoE%E7%89%A9%E7%90%86%E5%B8%83%E5%B1%80/",
-          "date": "2026-05-17"
-        },
-        {
-          "title": "reiner-pope-full",
-          "url": "/collections/0.raw/wechat/2026-05-17/reiner-pope-full/",
-          "date": "2026-05-17"
-        }
-      ]
-    },
     "0.raw/weread": {
       "name": "weread",
       "path": "0.raw/weread",
@@ -15363,12 +15792,12 @@
         }
       ]
     },
-    "0.raw/articles": {
-      "name": "articles",
-      "path": "0.raw/articles",
-      "route": "0.raw/articles",
-      "url": "/collections/0.raw/articles/",
-      "count": 2,
+    "0.raw/weibo": {
+      "name": "weibo",
+      "path": "0.raw/weibo",
+      "route": "0.raw/weibo",
+      "url": "/collections/0.raw/weibo/",
+      "count": 6,
       "ancestors": [
         {
           "name": "文档库",
@@ -15377,554 +15806,6 @@
         {
           "name": "0.raw",
           "url": "/collections/0.raw/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "How I use LLMs as a staff engineer in 2026",
-          "url": "/collections/0.raw/articles/2026-05-17-how-i-use-llms-staff-engineer-2026/",
-          "date": "2026-05-17"
-        },
-        {
-          "title": "Agent Skills",
-          "url": "/collections/0.raw/articles/2026-05-06-agent-skills/",
-          "date": "2026-05-06"
-        }
-      ]
-    },
-    "wechat": {
-      "name": "wechat",
-      "path": "wechat",
-      "route": "wechat",
-      "url": "/collections/wechat/",
-      "count": 51,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        }
-      ],
-      "children": [
-        {
-          "name": "2026-05",
-          "url": "/collections/wechat/2026-05/",
-          "count": 2
-        },
-        {
-          "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
-          "url": "/collections/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
-          "count": 1
-        },
-        {
-          "name": "2026-05-12-大模型推理夯实-并行策略图解",
-          "url": "/collections/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
-          "count": 1
-        },
-        {
-          "name": "2026-05-25-听话的孩子有屎吃",
-          "url": "/collections/wechat/2026-05-25-听话的孩子有屎吃/",
-          "count": 1
-        },
-        {
-          "name": "2026-05-29-这份报告信息量有点大",
-          "url": "/collections/wechat/2026-05-29-这份报告信息量有点大/",
-          "count": 1
-        },
-        {
-          "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
-          "url": "/collections/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
-          "count": 1
-        },
-        {
-          "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-          "url": "/collections/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
-          "count": 1
-        },
-        {
-          "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
-          "url": "/collections/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
-          "count": 1
-        },
-        {
-          "name": "2026-07-06-要做不扫兴的人",
-          "url": "/collections/wechat/2026-07-06-要做不扫兴的人/",
-          "count": 1
-        },
-        {
-          "name": "2026-07-13-中国人口往何处去2026年版",
-          "url": "/collections/wechat/2026-07-13-中国人口往何处去2026年版/",
-          "count": 1
-        }
-      ],
-      "docs": [
-        {
-          "title": "资本开支悖论下的投资选择",
-          "url": "/collections/wechat/%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF%E6%82%96%E8%AE%BA%E4%B8%8B%E7%9A%84%E6%8A%95%E8%B5%84%E9%80%89%E6%8B%A9/",
-          "date": "2026-08-08"
-        },
-        {
-          "title": "关于宏观现金流的一些思考（改变你的认知）",
-          "url": "/collections/wechat/2026-08-07-%E5%85%B3%E4%BA%8E%E5%AE%8F%E8%A7%82%E7%8E%B0%E9%87%91%E6%B5%81%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83-%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E8%AE%A4%E7%9F%A5/",
-          "date": "2026-08-07"
-        },
-        {
-          "title": "详细分析一下Attention, Sparse or Linear?",
-          "url": "/collections/wechat/%E8%AF%A6%E7%BB%86%E5%88%86%E6%9E%90%E4%B8%80%E4%B8%8BAttention-Sparse-or-Linear/",
-          "date": "2026-07-31"
-        },
-        {
-          "title": "Better Harnesses, Smaller LLM！CMU 用自动化 Harness 让小模型 Agent 成本骤降 90%",
-          "url": "/collections/wechat/better-harnesses-smaller-llm/",
-          "date": "2026-07-24"
-        },
-        {
-          "title": "现在，48GB Mac 也能运行 122B 模型！腾讯优图 Palm-Infra：用图执行、W4 量化与 SSD 专家缓存，重写端侧大模型推理边界",
-          "url": "/collections/wechat/2026-07-23-Palm-Infra-48GB-Mac%E8%BF%90%E8%A1%8C122B%E6%A8%A1%E5%9E%8B/",
-          "date": "2026-07-23"
-        },
-        {
-          "title": "draft model 怎么训练、DSpark 如何做动态 verify？从 EAGLE 到 DSpark，拆解最新的推测解码技术",
-          "url": "/collections/wechat/2026-07-23-%E6%8E%A8%E6%B5%8B%E8%A7%A3%E7%A0%81%E6%8A%80%E6%9C%AF-%E4%BB%8EEAGLE%E5%88%B0DSpark/",
-          "date": "2026-07-23"
-        },
-        {
-          "title": "浅谈 AI 编译器趋势：从更快的 kernel 到重新定义执行边界",
-          "url": "/collections/wechat/2026-07-18-%E6%B5%85%E8%B0%88AI%E7%BC%96%E8%AF%91%E5%99%A8%E8%B6%8B%E5%8A%BF-%E4%BB%8E%E6%9B%B4%E5%BF%AB%E7%9A%84kernel%E5%88%B0%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%89%E6%89%A7%E8%A1%8C%E8%BE%B9%E7%95%8C/",
-          "date": "2026-07-18"
-        },
-        {
-          "title": "无 GPU 也能玩转 CuTe！tensor-layouts：一份纯 Python 的 CuTe 代数实现，让 GPU 张量布局变成可读、可玩、可视",
-          "url": "/collections/wechat/2026-07-14-%E6%97%A0-GPU-%E4%B9%9F%E8%83%BD%E7%8E%A9%E8%BD%AC-CuTe-tensor-layouts-%E4%B8%80%E4%BB%BD%E7%BA%AF-Python-%E7%9A%84-CuTe-%E4%BB%A3%E6%95%B0%E5%AE%9E%E7%8E%B0%2C%E8%AE%A9-GPU/",
-          "date": "2026-07-14"
-        },
-        {
-          "title": "赌注和劳累",
-          "url": "/collections/wechat/%E8%B5%8C%E6%B3%A8%E5%92%8C%E5%8A%B3%E7%B4%AF/",
-          "date": "2026-07-10"
-        },
-        {
-          "title": "推测解码技术演进",
-          "url": "/collections/wechat/%E6%8E%A8%E6%B5%8B%E8%A7%A3%E7%A0%81%E6%8A%80%E6%9C%AF%E6%BC%94%E8%BF%9B-Medusa%E5%88%B0JetSpec/",
-          "date": "2026-07-10"
-        },
-        {
-          "title": "一文看懂什么是HBM / HIGH BANDWIDTH MEMORY",
-          "url": "/collections/wechat/2026-07-07-%E4%B8%80%E6%96%87%E7%9C%8B%E6%87%82%E4%BB%80%E4%B9%88%E6%98%AFHBM/",
-          "date": "2026-07-07"
-        },
-        {
-          "title": "迈向AI Native：技术团队的范式跃迁与组织进化",
-          "url": "/collections/wechat/2025-07-04-%E8%BF%88%E5%90%91AI-Native-%E6%8A%80%E6%9C%AF%E5%9B%A2%E9%98%9F%E7%9A%84%E8%8C%83%E5%BC%8F%E8%B7%83%E8%BF%81%E4%B8%8E%E7%BB%84%E7%BB%87%E8%BF%9B%E5%8C%96/",
-          "date": "2026-07-04"
-        },
-        {
-          "title": "OpenURMA 论文阅读：把 RDMA 的 PCIe 往返改成片上总线访问",
-          "url": "/collections/wechat/2026-06-30-OpenURMA%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB%E6%8A%8ARDMA%E7%9A%84PCIe%E5%BE%80%E8%BF%94%E6%94%B9%E6%88%90%E7%89%87%E4%B8%8A%E6%80%BB%E7%BA%BF%E8%AE%BF%E9%97%AE/",
-          "date": "2026-07-04"
-        },
-        {
-          "title": "AI Infra 早报｜DSA 跨引擎共振：稀疏注意力进入省算力阶段，MX 量化接受精度验收",
-          "url": "/collections/wechat/2026-07-04-AI-Infra-%E6%97%A9%E6%8A%A5DSA-%E8%B7%A8%E5%BC%95%E6%93%8E%E5%85%B1%E6%8C%AF%E7%A8%80%E7%96%8F%E6%B3%A8%E6%84%8F%E5%8A%9B%E8%BF%9B%E5%85%A5%E7%9C%81%E7%AE%97%E5%8A%9B%E9%98%B6%E6%AE%B5MX-%E9%87%8F%E5%8C%96%E6%8E%A5%E5%8F%97%E7%B2%BE%E5%BA%A6%E9%AA%8C%E6%94%B6/",
-          "date": "2026-07-04"
-        },
-        {
-          "title": "深入理解大模型底层：分词器、词向量与词向量矩阵",
-          "url": "/collections/wechat/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%95%E5%B1%82-%E5%88%86%E8%AF%8D%E5%99%A8-%E8%AF%8D%E5%90%91%E9%87%8F%E4%B8%8E%E8%AF%8D%E5%90%91%E9%87%8F%E7%9F%A9%E9%98%B5/",
-          "date": "2026-07-02"
-        },
-        {
-          "title": "AMD新款自适应SoC：摒弃HBM，转向LPDDR",
-          "url": "/collections/wechat/AMD%E6%96%B0%E6%AC%BE%E8%87%AA%E9%80%82%E5%BA%94SoC-%E6%91%92%E5%BC%83HBM-%E8%BD%AC%E5%90%91LPDDR/",
-          "date": "2026-07-02"
-        },
-        {
-          "title": "债务型经济与现金流困境",
-          "url": "/collections/wechat/2026-07-01-debt-economy-cashflow/",
-          "date": "2026-07-01"
-        },
-        {
-          "title": "OpenURMA 深度解读：Unified Bus 的 clean-room 实现与远端内存访问成本拆解",
-          "url": "/collections/wechat/2026-07-01-openurma-unifiedbus-reading/",
-          "date": "2026-07-01"
-        },
-        {
-          "title": "AI 的下一个风口——端侧智能",
-          "url": "/collections/wechat/2026-06-21-AI%E7%9A%84%E4%B8%8B%E4%B8%80%E4%B8%AA%E9%A3%8E%E5%8F%A3%E7%AB%AF%E4%BE%A7%E6%99%BA%E8%83%BD/",
-          "date": "2026-06-21"
-        },
-        {
-          "title": "LLW DRAM：智能手机即将迎来轻量化HBM",
-          "url": "/collections/wechat/LLW-DRAM-%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A5%E8%BD%BB%E9%87%8F%E5%8C%96HBM/",
-          "date": "2026-06-16"
-        },
-        {
-          "title": "主流Agent Harness实现对比——Memory篇",
-          "url": "/collections/wechat/2026-06-03-agent-harness-memory-comparison/",
-          "date": "2026-06-03"
-        },
-        {
-          "title": "不跑训练就能算出 MFU！摩尔线程静态分析引擎SimuMax，把 TP/PP/EP/CP 全装进了几千行 Python",
-          "url": "/collections/wechat/2026-06-02-SimuMax%E9%9D%99%E6%80%81%E5%88%86%E6%9E%90%E5%BC%95%E6%93%8E/",
-          "date": "2026-06-02"
-        },
-        {
-          "title": "Compute MFU Without Running Training! Moore Threads' Static Analysis Engine SimuMax: Packing TP/PP/EP/CP into a Few Thousand Lines of Python",
-          "url": "/collections/wechat/2026-06-02-SimuMax-static-analysis-engine/",
-          "date": "2026-06-02"
-        },
-        {
-          "title": "拆解智元：一台机器人，三份收入，一张资本网",
-          "url": "/collections/wechat/2026-05-31-%E6%8B%86%E8%A7%A3%E6%99%BA%E5%85%83-%E4%B8%80%E5%8F%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%89%E4%BB%BD%E6%94%B6%E5%85%A5%E4%B8%80%E5%BC%A0%E8%B5%84%E6%9C%AC%E7%BD%91/",
-          "date": "2026-05-31"
-        },
-        {
-          "title": "Reasonix 源码分析：为缓存命中而生的 Agent Loop",
-          "url": "/collections/wechat/2026-05-31-reasonix-source-code-analysis/",
-          "date": "2026-05-31"
-        },
-        {
-          "title": "培风客 - 生成式AI投资与技术周期",
-          "url": "/collections/wechat/2026-05-30-peifengke-gai-investment/",
-          "date": "2026-05-30"
-        },
-        {
-          "title": "Harness 的尽头不是缰绳，是镜子：AI 时代最沉默的那场革命",
-          "url": "/collections/wechat/2026-05-28-Harness%E7%9A%84%E5%B0%BD%E5%A4%B4%E4%B8%8D%E6%98%AF%E7%BC%B0%E7%BB%B3%E6%98%AF%E9%95%9C%E5%AD%90/",
-          "date": "2026-05-28"
-        },
-        {
-          "title": "浅析PCIe掉电时序12V、PERST#与REFCLK",
-          "url": "/collections/wechat/2026-05-19-%E6%B5%85%E6%9E%90PCIe%E6%8E%89%E7%94%B5%E6%97%B6%E5%BA%8F/",
-          "date": "2026-05-19"
-        },
-        {
-          "title": "LLM近期重大架构进化一览：从Gemma 4到DeepSeek V4",
-          "url": "/collections/wechat/2026-05-19-LLM%E8%BF%91%E6%9C%9F%E9%87%8D%E5%A4%A7%E6%9E%B6%E6%9E%84%E8%BF%9B%E5%8C%96%E4%B8%80%E8%A7%88-%E4%BB%8EGemma-4%E5%88%B0DeepSeek-V4/",
-          "date": "2026-05-19"
-        },
-        {
-          "title": "答读者问：个人投资者如何学习选择主动权益基金？",
-          "url": "/collections/wechat/2026-05-09-%E7%AD%94%E8%AF%BB%E8%80%85%E9%97%AE%E4%B8%AA%E4%BA%BA%E6%8A%95%E8%B5%84%E8%80%85%E5%A6%82%E4%BD%95%E5%AD%A6%E4%B9%A0%E9%80%89%E6%8B%A9%E4%B8%BB%E5%8A%A8%E6%9D%83%E7%9B%8A%E5%9F%BA%E9%87%91/",
-          "date": "2026-05-09"
-        },
-        {
-          "title": "未知标题",
-          "url": "/collections/wechat/2026-05-09-%E6%9C%AA%E7%9F%A5%E6%A0%87%E9%A2%98/",
-          "date": "2026-05-09"
-        },
-        {
-          "title": "抖音动态体验优化实践与思考",
-          "url": "/collections/wechat/2026-05-09-%E6%8A%96%E9%9F%B3%E5%8A%A8%E6%80%81%E4%BD%93%E9%AA%8C%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5%E4%B8%8E%E6%80%9D%E8%80%83/",
-          "date": "2026-05-09"
-        },
-        {
-          "title": "抖音动态体验优化实践与思考",
-          "url": "/collections/wechat/2026-05-09-%E6%8A%96%E9%9F%B3%E5%8A%A8%E6%80%81%E4%BD%93%E9%AA%8C%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5%E4%B8%8E%E6%80%9D%E8%80%83_1/",
-          "date": "2026-05-09"
-        },
-        {
-          "title": "Weixin Official Accounts Platform",
-          "url": "/collections/wechat/2026-05-08-WeixinOfficialAccountsPlatform/",
-          "date": "2026-05-08"
-        },
-        {
-          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
-          "url": "/collections/wechat/2026-05-08-TokenSpeed-LLM%E6%8E%A8%E7%90%86%E6%B5%81%E6%B0%B4%E7%BA%BF/",
-          "date": "2026-05-08"
-        },
-        {
-          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
-          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2/",
-          "date": "2026-05-08"
-        },
-        {
-          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
-          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2_1/",
-          "date": "2026-05-08"
-        },
-        {
-          "title": "TokenSpeed 把 LLM 推理拆成可控流水线，为智能体编码时代重写 LLM 推理引擎的控制平面",
-          "url": "/collections/wechat/2026-05-08-TokenSpeed%E6%8A%8ALLM%E6%8E%A8%E7%90%86%E6%8B%86%E6%88%90%E5%8F%AF%E6%8E%A7%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E7%BC%96%E7%A0%81%E6%97%B6%E4%BB%A3%E9%87%8D%E5%86%99LLM%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E7%9A%84%E6%8E%A7%E5%88%B6%E5%B9%B3%E9%9D%A2_2/",
-          "date": "2026-05-08"
-        },
-        {
-          "title": "AI 时代下的“认知投降”",
-          "url": "/collections/wechat/2026-05-07-AI-%E6%97%B6%E4%BB%A3%E4%B8%8B%E7%9A%84-%E8%AE%A4%E7%9F%A5%E6%8A%95%E9%99%8D/",
-          "date": "2026-05-07"
-        },
-        {
-          "title": "图解DeepSeek V4：详细计算流程解析",
-          "url": "/collections/wechat/2026-04-27-tujie-deepseek-v4/",
-          "date": "2026-04-27"
-        }
-      ]
-    },
-    "wechat/2026-05": {
-      "name": "2026-05",
-      "path": "wechat/2026-05",
-      "route": "wechat/2026-05",
-      "url": "/collections/wechat/2026-05/",
-      "count": 2,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "答读者问：个人投资者如何学习选择主动权益基金？",
-          "url": "/collections/wechat/2026-05/2026-05-20-%E4%B8%AA%E4%BA%BA%E6%8A%95%E8%B5%84%E8%80%85%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9%E4%B8%BB%E5%8A%A8%E6%9D%83%E7%9B%8A%E5%9F%BA%E9%87%91/",
-          "date": "2026-05-20"
-        },
-        {
-          "title": "用苹果 M5 Max 跑大模型真的省钱吗？",
-          "url": "/collections/wechat/2026-05/2026-05-20-%E7%94%A8%E8%8B%B9%E6%9E%9CM5-Max%E8%B7%91%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%9C%9F%E7%9A%84%E7%9C%81%E9%92%B1%E5%90%97/",
-          "date": "2026-05-20"
-        }
-      ]
-    },
-    "wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法": {
-      "name": "2026-05-12-了解下-FlashInfer-SKILLS-写法",
-      "path": "wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
-      "route": "wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法",
-      "url": "/collections/wechat/2026-05-12-了解下-FlashInfer-SKILLS-写法/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "了解下 FlashInfer SKILLS 写法",
-          "url": "/collections/wechat/2026-05-12-%E4%BA%86%E8%A7%A3%E4%B8%8B-FlashInfer-SKILLS-%E5%86%99%E6%B3%95/2026-05-12-%E4%BA%86%E8%A7%A3%E4%B8%8B-FlashInfer-SKILLS-%E5%86%99%E6%B3%95/",
-          "date": "2026-05-12"
-        }
-      ]
-    },
-    "wechat/2026-05-12-大模型推理夯实-并行策略图解": {
-      "name": "2026-05-12-大模型推理夯实-并行策略图解",
-      "path": "wechat/2026-05-12-大模型推理夯实-并行策略图解",
-      "route": "wechat/2026-05-12-大模型推理夯实-并行策略图解",
-      "url": "/collections/wechat/2026-05-12-大模型推理夯实-并行策略图解/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "大模型推理夯实：并行策略图解",
-          "url": "/collections/wechat/2026-05-12-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%A4%AF%E5%AE%9E-%E5%B9%B6%E8%A1%8C%E7%AD%96%E7%95%A5%E5%9B%BE%E8%A7%A3/2026-05-12-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86%E5%A4%AF%E5%AE%9E-%E5%B9%B6%E8%A1%8C%E7%AD%96%E7%95%A5%E5%9B%BE%E8%A7%A3/",
-          "date": "2026-05-12"
-        }
-      ]
-    },
-    "wechat/2026-05-25-听话的孩子有屎吃": {
-      "name": "2026-05-25-听话的孩子有屎吃",
-      "path": "wechat/2026-05-25-听话的孩子有屎吃",
-      "route": "wechat/2026-05-25-听话的孩子有屎吃",
-      "url": "/collections/wechat/2026-05-25-听话的孩子有屎吃/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "听话的孩子有屎吃",
-          "url": "/collections/wechat/2026-05-25-%E5%90%AC%E8%AF%9D%E7%9A%84%E5%AD%A9%E5%AD%90%E6%9C%89%E5%B1%8E%E5%90%83/index/",
-          "date": "2026-05-25"
-        }
-      ]
-    },
-    "wechat/2026-05-29-这份报告信息量有点大": {
-      "name": "2026-05-29-这份报告信息量有点大",
-      "path": "wechat/2026-05-29-这份报告信息量有点大",
-      "route": "wechat/2026-05-29-这份报告信息量有点大",
-      "url": "/collections/wechat/2026-05-29-这份报告信息量有点大/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "这份报告信息量有点大",
-          "url": "/collections/wechat/2026-05-29-%E8%BF%99%E4%BB%BD%E6%8A%A5%E5%91%8A%E4%BF%A1%E6%81%AF%E9%87%8F%E6%9C%89%E7%82%B9%E5%A4%A7/index/",
-          "date": "2026-05-29"
-        }
-      ]
-    },
-    "wechat/2026-07-05-老登对AI时代的思考：盛世与先驱": {
-      "name": "2026-07-05-老登对AI时代的思考：盛世与先驱",
-      "path": "wechat/2026-07-05-老登对AI时代的思考：盛世与先驱",
-      "route": "wechat/2026-07-05-老登对AI时代的思考-盛世与先驱",
-      "url": "/collections/wechat/2026-07-05-老登对AI时代的思考-盛世与先驱/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "老登对AI时代的思考：盛世与先驱",
-          "url": "/collections/wechat/2026-07-05-%E8%80%81%E7%99%BB%E5%AF%B9AI%E6%97%B6%E4%BB%A3%E7%9A%84%E6%80%9D%E8%80%83-%E7%9B%9B%E4%B8%96%E4%B8%8E%E5%85%88%E9%A9%B1/index/",
-          "date": "2026-07-05"
-        }
-      ]
-    },
-    "wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机": {
-      "name": "2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-      "path": "wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-      "route": "wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机",
-      "url": "/collections/wechat/2026-07-06-AI芯片的下一个五年四-CPU存储网卡交换机/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "AI芯片的下一个五年（四）：CPU，存储，网卡和交换机",
-          "url": "/collections/wechat/2026-07-06-AI%E8%8A%AF%E7%89%87%E7%9A%84%E4%B8%8B%E4%B8%80%E4%B8%AA%E4%BA%94%E5%B9%B4%E5%9B%9B-CPU%E5%AD%98%E5%82%A8%E7%BD%91%E5%8D%A1%E4%BA%A4%E6%8D%A2%E6%9C%BA/index/",
-          "date": "2026-07-06"
-        }
-      ]
-    },
-    "wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！": {
-      "name": "2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
-      "path": "wechat/2026-07-06-存储寡头游说白宫背后：短缺要扛到2027！",
-      "route": "wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027",
-      "url": "/collections/wechat/2026-07-06-存储寡头游说白宫背后-短缺要扛到2027/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "存储寡头游说白宫背后：短缺要扛到2027！",
-          "url": "/collections/wechat/2026-07-06-%E5%AD%98%E5%82%A8%E5%AF%A1%E5%A4%B4%E6%B8%B8%E8%AF%B4%E7%99%BD%E5%AE%AB%E8%83%8C%E5%90%8E-%E7%9F%AD%E7%BC%BA%E8%A6%81%E6%89%9B%E5%88%B02027/index/",
-          "date": "2026-07-06"
-        }
-      ]
-    },
-    "wechat/2026-07-06-要做不扫兴的人": {
-      "name": "2026-07-06-要做不扫兴的人",
-      "path": "wechat/2026-07-06-要做不扫兴的人",
-      "route": "wechat/2026-07-06-要做不扫兴的人",
-      "url": "/collections/wechat/2026-07-06-要做不扫兴的人/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "要做不扫兴的人",
-          "url": "/collections/wechat/2026-07-06-%E8%A6%81%E5%81%9A%E4%B8%8D%E6%89%AB%E5%85%B4%E7%9A%84%E4%BA%BA/index/",
-          "date": "2026-07-06"
-        }
-      ]
-    },
-    "wechat/2026-07-13-中国人口往何处去2026年版": {
-      "name": "2026-07-13-中国人口往何处去2026年版",
-      "path": "wechat/2026-07-13-中国人口往何处去2026年版",
-      "route": "wechat/2026-07-13-中国人口往何处去2026年版",
-      "url": "/collections/wechat/2026-07-13-中国人口往何处去2026年版/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        },
-        {
-          "name": "wechat",
-          "url": "/collections/wechat/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "中国人口往何处去？（2026年版）",
-          "url": "/collections/wechat/2026-07-13-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%8F%A3%E5%BE%80%E4%BD%95%E5%A4%84%E5%8E%BB2026%E5%B9%B4%E7%89%88/index/",
-          "date": "2026-07-13"
-        }
-      ]
-    },
-    "weibo": {
-      "name": "weibo",
-      "path": "weibo",
-      "route": "weibo",
-      "url": "/collections/weibo/",
-      "count": 6,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
         }
       ],
       "children": [],
@@ -15961,16 +15842,20 @@
         }
       ]
     },
-    "blog": {
+    "0.raw/blog": {
       "name": "blog",
-      "path": "blog",
-      "route": "blog",
-      "url": "/collections/blog/",
+      "path": "0.raw/blog",
+      "route": "0.raw/blog",
+      "url": "/collections/0.raw/blog/",
       "count": 3,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -15992,16 +15877,50 @@
         }
       ]
     },
-    "github": {
-      "name": "github",
-      "path": "github",
-      "route": "github",
-      "url": "/collections/github/",
+    "0.raw/articles": {
+      "name": "articles",
+      "path": "0.raw/articles",
+      "route": "0.raw/articles",
+      "url": "/collections/0.raw/articles/",
       "count": 2,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
+        }
+      ],
+      "children": [],
+      "docs": [
+        {
+          "title": "How I use LLMs as a staff engineer in 2026",
+          "url": "/collections/0.raw/articles/2026-05-17-how-i-use-llms-staff-engineer-2026/",
+          "date": "2026-05-17"
+        },
+        {
+          "title": "Agent Skills",
+          "url": "/collections/0.raw/articles/2026-05-06-agent-skills/",
+          "date": "2026-05-06"
+        }
+      ]
+    },
+    "0.raw/github": {
+      "name": "github",
+      "path": "0.raw/github",
+      "route": "0.raw/github",
+      "url": "/collections/0.raw/github/",
+      "count": 2,
+      "ancestors": [
+        {
+          "name": "文档库",
+          "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -16018,16 +15937,20 @@
         }
       ]
     },
-    "economy": {
+    "0.raw/economy": {
       "name": "economy",
-      "path": "economy",
-      "route": "economy",
-      "url": "/collections/economy/",
+      "path": "0.raw/economy",
+      "route": "0.raw/economy",
+      "url": "/collections/0.raw/economy/",
       "count": 1,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -16039,16 +15962,20 @@
         }
       ]
     },
-    "lesswrong": {
+    "0.raw/lesswrong": {
       "name": "lesswrong",
-      "path": "lesswrong",
-      "route": "lesswrong",
-      "url": "/collections/lesswrong/",
+      "path": "0.raw/lesswrong",
+      "route": "0.raw/lesswrong",
+      "url": "/collections/0.raw/lesswrong/",
       "count": 1,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -16060,16 +15987,20 @@
         }
       ]
     },
-    "moondream": {
+    "0.raw/moondream": {
       "name": "moondream",
-      "path": "moondream",
-      "route": "moondream",
-      "url": "/collections/moondream/",
+      "path": "0.raw/moondream",
+      "route": "0.raw/moondream",
+      "url": "/collections/0.raw/moondream/",
       "count": 1,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -16081,37 +16012,20 @@
         }
       ]
     },
-    "web": {
-      "name": "web",
-      "path": "web",
-      "route": "web",
-      "url": "/collections/web/",
-      "count": 1,
-      "ancestors": [
-        {
-          "name": "文档库",
-          "url": "/collections/"
-        }
-      ],
-      "children": [],
-      "docs": [
-        {
-          "title": "Recursive Language Models (RLMs)",
-          "url": "/collections/web/2026-07-20-recursive-language-models/",
-          "date": "2026-07-20"
-        }
-      ]
-    },
-    "x": {
+    "0.raw/x": {
       "name": "x",
-      "path": "x",
-      "route": "x",
-      "url": "/collections/x/",
+      "path": "0.raw/x",
+      "route": "0.raw/x",
+      "url": "/collections/0.raw/x/",
       "count": 1,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
@@ -16123,16 +16037,20 @@
         }
       ]
     },
-    "xhs": {
+    "0.raw/xhs": {
       "name": "xhs",
-      "path": "xhs",
-      "route": "xhs",
-      "url": "/collections/xhs/",
+      "path": "0.raw/xhs",
+      "route": "0.raw/xhs",
+      "url": "/collections/0.raw/xhs/",
       "count": 1,
       "ancestors": [
         {
           "name": "文档库",
           "url": "/collections/"
+        },
+        {
+          "name": "0.raw",
+          "url": "/collections/0.raw/"
         }
       ],
       "children": [],
