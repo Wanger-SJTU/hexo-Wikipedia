@@ -8,6 +8,51 @@
  */
 const TOKEN_RE = /@@HEXOMATH_(\d+)@@/g;
 
+// ─────────────────────────────────────────────────────────────────────────────
+// URL 掩码：公式识别绝不能碰图片/链接的 URL
+//
+// 历史坑（2026-12-02 线上复验发现）：
+//   convertBareInlineMath 的 tokenRe 会把
+//     .../asset/d5123635e8_v2-xxx_l.jpg_source_32738c0c
+//   里的 `_xxx` 当成公式下标，渲染成
+//     .../asset/d5123635e8_v2-<span class="math-tex" data-tex="…"></span>.jpg
+//   图片 URL 直接被改坏 → 线上 18 张图 404（2022-07-01-systemc-notes-1）。
+//   触发条件是图片前有正文（如 `1. Introduction…![图片](<…>)`），
+//   `^!\[` 那道守卫拦不住，tokenRe 直接啃 URL 里的 `_1440w`。
+//
+// 解法：在所有公式变换之前，把 markdown 图片/链接的 URL 与尖括号自动链接
+// 换成不可见的槽位占位符，变换完再原样还原。
+// 槽位不含 `$`/`\`/`^`/`_`，不会干扰任何公式正则。
+// ─────────────────────────────────────────────────────────────────────────────
+const URL_SLOT_PREFIX = '\u0000';
+
+function maskUrls(content) {
+  const urls = [];
+  const put = (url) => {
+    urls.push(url);
+    return URL_SLOT_PREFIX + (urls.length - 1) + URL_SLOT_PREFIX;
+  };
+  let out = String(content == null ? '' : content);
+  // markdown 图片 / 链接：只替换 URL 部分，保留标签与括号
+  out = out.replace(/(!?\[[^\]\n]*\])\((<[^>\n]*>|[^)\n]*)\)/g, (whole, label, url) => {
+    return label + '(' + put(url) + ')';
+  });
+  // 尖括号自动链接 <https://...> / </path/...>
+  out = out.replace(/<((?:[a-z][a-z0-9+.-]*:\/\/|\/)[^>\s]+)>/gi, (whole, url) => put(url));
+  return { text: out, urls };
+}
+
+function unmaskUrls(text, urls) {
+  if (!urls || !urls.length) return String(text);
+  return String(text).replace(
+    new RegExp(URL_SLOT_PREFIX + '(\\d+)' + URL_SLOT_PREFIX, 'g'),
+    (whole, index) => {
+      const v = urls[Number(index)];
+      return v == null ? whole : v;
+    }
+  );
+}
+
 function escapeAttr(value) {
   return String(value == null ? '' : value)
     .replace(/&/g, '&amp;')
@@ -257,14 +302,20 @@ function restoreMath(html, store) {
 hexo.extend.filter.register('before_post_render', function (data) {
   if (!data || typeof data.content !== 'string' || !data.content) return data;
   if (!/\$|\\\(|\\\[|\\(left|right|begin\{)/.test(data.content)) return data;
-  data.content = convertMathCodeSpans(data.content);
-  data.content = convertBareInlineMath(data.content);
-  data.content = wrapBareMathLines(data.content);
+  // 先把 URL 掩成占位符：公式识别绝不能改写图片/链接地址
+  const masked = maskUrls(data.content);
+  let content = masked.text;
+  content = convertMathCodeSpans(content);
+  content = convertBareInlineMath(content);
+  content = wrapBareMathLines(content);
   const store = [];
-  const content = extractMath(data.content, store);
+  content = extractMath(content, store);
+  content = unmaskUrls(content, masked.urls);
   if (store.length) {
     data.content = content;
     data.__hexoMath = store;
+  } else {
+    data.content = content;
   }
   return data;
 }, 11);
