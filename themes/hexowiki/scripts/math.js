@@ -140,6 +140,7 @@ function convertBareInlineMath(content) {
   const lines = String(content == null ? '' : content).split('\n');
   const out = [];
   let fence = null;
+  let inMath = false;
   const hasCjk = (text) => /[\u3400-\u9fff]/.test(text);
   const mathHint = /\\[a-zA-Z]+|[_^]\{[^}]*\}|[_^][A-Za-z0-9]/;
   const tokenRe = /(?<![A-Za-z0-9_$])([A-Za-z][A-Za-z0-9]*(?:_\{[^}]*\}|\^\{[^}]*\}|_[A-Za-z0-9]+|\^[A-Za-z0-9]+))(?![A-Za-z0-9_$])/g;
@@ -148,6 +149,20 @@ function convertBareInlineMath(content) {
     if (f) {
       if (!fence) fence = f[1][0];
       else if (f[1][0] === fence) fence = null;
+      out.push(line);
+      continue;
+    }
+    // ⚠️ 已经在 $$ 块里的行，绝不能再当「裸公式」重包一层。
+    //    否则会凭空多出一对 $$，把后面所有 $$ 块的配对全部错位，
+    //    正文和图片会被吞进数学块里（线上表现：图片不渲染 + 大段正文变公式）。
+    //    2026-12-02 实测：cache-or-load-first 篇 44 行公式在块内被重包，
+    //    39 个 $$ 块错位成 38 个，11 张图 + 3 段正文进了 math-tex。
+    if (line.trim() === '$$') {
+      inMath = !inMath;
+      out.push(line);
+      continue;
+    }
+    if (inMath) {
       out.push(line);
       continue;
     }
@@ -181,6 +196,7 @@ function wrapBareMathLines(content) {
   const lines = String(content == null ? '' : content).split('\n');
   const out = [];
   let fence = null;
+  let inMath = false;
   const mathHint = /\\(left|right|begin\{|end\{|frac|sum|int|cdot|times|sqrt|mathbf|text|overline|hat|vec|displaystyle)/;
   for (const line of lines) {
     const f = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
@@ -191,6 +207,18 @@ function wrapBareMathLines(content) {
       continue;
     }
     if (fence) {
+      out.push(line);
+      continue;
+    }
+    // ⚠️ 同 convertBareInlineMath：已在 $$ 块里的行不能再包一层。
+    //    否则凭空多出一对 $$，后面所有 $$ 块配对错位，
+    //    正文和图片被吞进 math-tex（cache-or-load-first 篇实测 8 行）。
+    if (line.trim() === '$$') {
+      inMath = !inMath;
+      out.push(line);
+      continue;
+    }
+    if (inMath) {
       out.push(line);
       continue;
     }
@@ -311,6 +339,14 @@ hexo.extend.filter.register('before_post_render', function (data) {
   const store = [];
   content = extractMath(content, store);
   content = unmaskUrls(content, masked.urls);
+  // ⚠️ 数学块的正文被存进了 store[].tex，URL 槽位也一起存进去了。
+  //    只还原 content 不还原 store 的话，data-tex 属性里会漏出 \x00 槽位，
+  //    线上表现是页面上出现一堆乱码字符（2026-12-02 实测 cache-or-load-first 篇 22 个）。
+  for (let i = 0; i < store.length; i++) {
+    if (store[i] && typeof store[i].tex === 'string') {
+      store[i].tex = unmaskUrls(store[i].tex, masked.urls);
+    }
+  }
   if (store.length) {
     data.content = content;
     data.__hexoMath = store;
