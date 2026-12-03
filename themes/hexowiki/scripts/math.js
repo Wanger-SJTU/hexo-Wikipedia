@@ -25,6 +25,45 @@ const TOKEN_RE = /@@HEXOMATH_(\d+)@@/g;
 // 槽位不含 `$`/`\`/`^`/`_`，不会干扰任何公式正则。
 // ─────────────────────────────────────────────────────────────────────────────
 const URL_SLOT_PREFIX = '\u0000';
+const CODE_BLOCK_SLOT_PREFIX = '\u0001';
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 代码块占位符：hexo 内置 backtick_code_block 过滤器会把 ``` 围栏块
+//   预先高亮成 HTML，并包进 <hexoPostRenderCodeBlock>…</hexoPostRenderCodeBlock>，
+//   整块压在一行里（换行变 <br>）。
+//   这个形态既不是 ``` 围栏、也不是 4 空格缩进，于是主题的公式识别会把它
+//   当普通正文扫一遍：代码里的 snake_case 标识符（built_in / child_key /
+//   page_size / MODEL_PATH …）全被当成行内公式吞掉，页面上的代码块变成一片
+//   公式乱码，且整块代码被塞进一个 display math 块里。
+//   2026-12-03 实测：SGLang Radix Cache 篇 197 个 data-tex；全库 57 篇
+//   约 3484 处中招。
+//
+// 解法：公式处理前把「含 hexoPostRenderCodeBlock 的整行」换成槽位占位符，
+//       处理完原样还原。槽位不含 $ \ ^ _，不会干扰任何公式正则。
+// ─────────────────────────────────────────────────────────────────────────────
+function maskCodeBlocks(content) {
+  const blocks = [];
+  const out = String(content == null ? '' : content)
+    .split('\n')
+    .map((line) => {
+      if (line.indexOf('hexoPostRenderCodeBlock') === -1) return line;
+      blocks.push(line);
+      return CODE_BLOCK_SLOT_PREFIX + (blocks.length - 1) + CODE_BLOCK_SLOT_PREFIX;
+    })
+    .join('\n');
+  return { text: out, blocks };
+}
+
+function unmaskCodeBlocks(text, blocks) {
+  if (!blocks || !blocks.length) return String(text);
+  return String(text).replace(
+    new RegExp(CODE_BLOCK_SLOT_PREFIX + '(\\d+)' + CODE_BLOCK_SLOT_PREFIX, 'g'),
+    (whole, index) => {
+      const v = blocks[Number(index)];
+      return v == null ? whole : v;
+    }
+  );
+}
 
 function maskUrls(content) {
   const urls = [];
@@ -104,17 +143,79 @@ function processLine(line, store) {
     .join('');
 }
 
+// ─────────────────────────────────────────────────────────────────────────────
+// 裸 token（base_sub / base^sup）是否像数学：
+//   像数学：x_i、t_j、log_2、O_r、H_kv、x_{i:j}、sum_{j=1}、alpha_t
+//   像代码：out_proj、input_ids、all_gather、token_ids、page_size、seq_len
+// 判据：基 ≤3 字符 且 下标 ≤2 字符；带花括号的一律当数学；
+//       另有一份数学常见词基白名单（log/exp/alpha/beta/…）。
+// 以前不设限 → 任何 snake_case 标识符都被当公式（2026-12-03 实测全库
+// 27 篇正文 + 88 篇反引号代码段中招，共约 3700 处）。
+// ─────────────────────────────────────────────────────────────────────────────
+const MATH_WORD_BASES = new Set([
+  'log', 'exp', 'sin', 'cos', 'tan', 'arg', 'max', 'min', 'sum', 'lim', 'det',
+  'alpha', 'beta', 'gamma', 'delta', 'theta', 'lambda', 'mu', 'sigma', 'phi',
+  'psi', 'omega', 'lr', 'gl', 'kl', 'ent', 'val', 'vec', 'mat', 'norm', 'dot',
+]);
+
+// 裸 token（base_sub / base^sup）是否像数学：
+//   像数学：x_i、t_j、log_2、O_r、H_kv、T_draft、p_hit、x_{i:j}、sum_{j=1}
+//   像代码：out_proj、input_ids、is_bigram、rank_i、dispatch_a、seq_len、
+//            EOS_ID、MASTER_ADDR、bmm_fp8、nav_hidden
+// 判据（2026-12-03 定稿）：
+//   1. 带花括号的一律当数学：x_{i:j}、sum_{j=1}、R^{k×r}
+//   2. 单字母基 + 任意下标，当数学：x_i、T_draft、p_hit、z_i、B_t
+//   3. 多字符基：只在数学词基白名单里才当数学（log_2、alpha_t…）
+//   4. 其余一律当代码标识符，不管下标多长
+//      （is_bigram / dispatch_a / out_proj / EOS_ID / MASTER_ADDR）
+//   5. 颜文字 T_T 不算数学
+// 原始实现不设限 → 任何 snake_case 标识符都被当公式（2026-12-03 实测全库
+// 27 篇正文 + 88 篇反引号代码段中招，共约 3700 处）。
+function isMathToken(token) {
+  const m = /^([A-Za-z][A-Za-z0-9]*)([_^])(.*)$/.exec(String(token == null ? '' : token));
+  if (!m) return false;
+  const base = m[1];
+  const sub = m[3];
+  // 花括号上下标：x_{i:j}、sum_{j=1}、x^{}
+  if (/[{}]/.test(sub)) return true;
+  // 颜文字 T_T 不是数学
+  if (base.length === 1 && sub.length === 1 && base === sub && /[A-Z]/.test(base)) return false;
+  // 单字母基：数学符号习惯（x_i、T_draft、p_hit）
+  if (base.length === 1) return true;
+  // 数学词基白名单
+  if (MATH_WORD_BASES.has(base.toLowerCase())) return sub.length <= 3;
+  // 其余当代码标识符
+  return false;
+}
+
+// 反引号里的内容是不是真 LaTeX。
+// 原实现只要出现 `word_sub` 就当 LaTeX → 代码标识符全被吞。
+// 现在只认两种情况：
+//   1. 明确的 LaTeX 记号：反斜杠命令、希腊字母宏、花括号上下标
+//   2. 单个数学 token：x_i、log_2、T_draft
+// 含运算符的多 token 表达式一律**不**当公式：
+//   `L = (T_draft + T_verify) / τ`、`torch.einsum('hdc,bhqd->bhqc', q_absorb, q_nope)`
+//   都是行内代码（作者的代码），不是公式，吞掉会破坏可读性。
+// 约束（2026-12-03）：代码块和行内代码不得被数学插件识别成公式。
+function isLatexCode(code) {
+  const text = String(code == null ? '' : code);
+  if (!text || /\$/.test(text)) return false;
+  // 反斜杠命令：至少 2 个小写字母（排除 Windows 路径式的大写词）
+  if (/\\[a-z]{2,}/.test(text)) return true;
+  // 希腊字母宏
+  if (/\\(Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)\b/.test(text)) return true;
+  // 花括号上下标
+  if (/[_^]\{[^}]*\}/.test(text)) return true;
+  // 单个裸 token
+  if (/^[A-Za-z][A-Za-z0-9]*[_^][A-Za-z0-9{}:.,-]+$/.test(text)) return isMathToken(text);
+  return false;
+}
+
 function convertMathCodeSpans(content) {
   const lines = String(content == null ? '' : content).split('\n');
   const out = [];
   let fence = null;
-  const isLatex = (code) => {
-    if (!code || /\$/.test(code)) return false;
-    if (/\\[a-zA-Z]+/.test(code)) return true;
-    if (/[_^]\{[^}]*\}/.test(code)) return true;
-    if (/^[A-Za-z][A-Za-z0-9]*[_^][A-Za-z0-9{}:.,-]+$/.test(code)) return true;
-    return false;
-  };
+  const isLatex = (code) => isLatexCode(code);
   for (const line of lines) {
     const f = /^\s{0,3}(`{3,}|~{3,})/.exec(line);
     if (f) {
@@ -175,6 +276,16 @@ function convertBareInlineMath(content) {
       out.push(line);
       continue;
     }
+    // ⚠️ 含 markdown 链接的行一律不当公式行。
+    //    URL 已被槽位掩码（不含 http://），所以「行内有 https://」这道守卫
+    //    对链接行失效；行内某个 snake_case 标识符（如 weight_proj）命中
+    //    mathHint 后，整行（含链接文字）会被包成 $...$，
+    //    渲染成「optimize indexer weight_proj-mma performance」整段乱码。
+    //    2026-12-03 实测：antsglang meetup 篇链接行被吞。
+    if (trimmed.indexOf('](') !== -1) {
+      out.push(line);
+      continue;
+    }
     // 整行公式（无中文）
     if (!hasCjk(trimmed) && mathHint.test(trimmed) && /[=\\]/.test(trimmed)) {
       out.push('$$\n' + trimmed + '\n$$');
@@ -187,7 +298,17 @@ function convertBareInlineMath(content) {
       continue;
     }
     // 行内 token：t_i / T_{i:j} / f_{i-1} ...
-    out.push(line.replace(tokenRe, (whole, token) => '$' + token + '$'));
+    // ⚠️ 必须跳过行内代码段：`out_proj`、`input_ids` 这类标识符写在反引号里，
+    //    不是公式。旧实现整行套 tokenRe，把反引号内容也吞了
+    //    （2026-12-03 实测全库 27 篇正文中招）。
+    //    同时 token 本身要用 isMathToken 过滤，否则 out_proj / page_size
+    //    这类长 snake_case 也会被当公式。
+    out.push(line
+      .split(/(`+[^`]*?`+)/g)
+      .map((part, idx) => (idx % 2 === 1
+        ? part
+        : part.replace(tokenRe, (whole, token) => (isMathToken(token) ? '$' + token + '$' : whole))))
+      .join(''));
   }
   return out.join('\n');
 }
@@ -330,8 +451,10 @@ function restoreMath(html, store) {
 hexo.extend.filter.register('before_post_render', function (data) {
   if (!data || typeof data.content !== 'string' || !data.content) return data;
   if (!/\$|\\\(|\\\[|\\(left|right|begin\{)/.test(data.content)) return data;
-  // 先把 URL 掩成占位符：公式识别绝不能改写图片/链接地址
-  const masked = maskUrls(data.content);
+  // 先把 hexo 已高亮的代码块整行掩成占位符：公式识别绝不能扫进代码块
+  const maskedCode = maskCodeBlocks(data.content);
+  // 再把 URL 掩成占位符：公式识别绝不能改写图片/链接地址
+  const masked = maskUrls(maskedCode.text);
   let content = masked.text;
   content = convertMathCodeSpans(content);
   content = convertBareInlineMath(content);
@@ -339,6 +462,7 @@ hexo.extend.filter.register('before_post_render', function (data) {
   const store = [];
   content = extractMath(content, store);
   content = unmaskUrls(content, masked.urls);
+  content = unmaskCodeBlocks(content, maskedCode.blocks);
   // ⚠️ 数学块的正文被存进了 store[].tex，URL 槽位也一起存进去了。
   //    只还原 content 不还原 store 的话，data-tex 属性里会漏出 \x00 槽位，
   //    线上表现是页面上出现一堆乱码字符（2026-12-02 实测 cache-or-load-first 篇 22 个）。
