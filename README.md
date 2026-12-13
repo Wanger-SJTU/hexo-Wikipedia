@@ -32,6 +32,7 @@
 │   ├── static/sidebar-resize.js # 左右侧栏拖拽
 │   └── components/             # Quartz 组件
 ├── scripts/
+│   ├── build.mjs               # 构建入口，可用 HEXWIKI_BASE_URL 覆盖域名
 │   └── localize-assets.mjs     # 本地化 d3 / PixiJS / KaTeX 资源
 ├── package.json
 └── public/                     # 构建产物，不提交

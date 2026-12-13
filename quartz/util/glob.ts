@@ -15,7 +15,9 @@ export async function glob(
     await globby(pattern, {
       cwd,
       ignore: ignorePatterns,
-      gitignore: true,
+      // The knowledge-base content is intentionally gitignored (external data),
+      // but must still be included when building. Do not apply .gitignore here.
+      gitignore: false,
     })
   ).map(toPosixPath)
   return fps as FilePath[]
