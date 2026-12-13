@@ -23,7 +23,8 @@
     "changeset": "changeset",
     "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
     "localize": "node scripts/localize-assets.mjs",
-    "build:local": "npx quartz build && node scripts/localize-assets.mjs"
+    "build": "node scripts/build.mjs",
+    "build:local": "node scripts/build.mjs && node scripts/localize-assets.mjs"
   },
   "engines": {
     "npm": ">=10.9.2",

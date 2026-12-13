@@ -62,10 +62,25 @@ function walk(dir) {
 
 walk(publicDir);
 
-// Images are served from the existing Hexo asset tree.
+// Images are optional and come from an explicit external directory.
+// Set HEXWIKI_IMAGES_DIR, or place an image tree under static/images.
 const imageLink = path.join(publicDir, "images");
 if (fs.existsSync(imageLink) || fs.lstatSync(imageLink, { throwIfNoEntry: false })) {
   fs.rmSync(imageLink, { recursive: true, force: true });
 }
-fs.symlinkSync("/home/wanger/codes/hexo-wiki/source/images", imageLink);
-console.log("[localize-assets] vendor + image symlink ready");
+const defaultImageDir = path.join(root, "static", "images");
+const imageSource = process.env.HEXWIKI_IMAGES_DIR
+  ? path.resolve(process.env.HEXWIKI_IMAGES_DIR)
+  : fs.existsSync(defaultImageDir)
+    ? defaultImageDir
+    : null;
+
+if (imageSource && fs.existsSync(imageSource)) {
+  fs.symlinkSync(imageSource, imageLink);
+  console.log(`[localize-assets] images -> ${imageSource}`);
+} else {
+  console.warn(
+    "[localize-assets] no image directory found; set HEXWIKI_IMAGES_DIR or add static/images/",
+  );
+}
+console.log("[localize-assets] vendor ready");

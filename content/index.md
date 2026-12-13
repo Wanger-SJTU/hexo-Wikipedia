@@ -13,35 +13,35 @@ description: 按原始目录整理的文档与笔记，支持全文搜索、关�
 </div>
 
 <div class="wiki-stats">
-  <div class="wiki-stat"><strong>2,508</strong><span>篇文档</span></div>
-  <div class="wiki-stat"><strong>149</strong><span>个标签</span></div>
+  <div class="wiki-stat"><strong>MD</strong><span>Markdown 文档</span></div>
+  <div class="wiki-stat"><strong>Tree</strong><span>目录浏览</span></div>
+  <div class="wiki-stat"><strong>Search</strong><span>全文搜索</span></div>
   <div class="wiki-stat"><strong>KaTeX</strong><span>公式渲染</span></div>
-  <div class="wiki-stat"><strong>∞</strong><span>双向链接</span></div>
 </div>
 
 <div class="wiki-section-title">从这里开始</div>
 
 <div class="wiki-cards">
-  <a class="wiki-card" href="/collections/0.raw/zhihu/ai-infra/">
-    <span class="wiki-card__kicker">AI INFRA</span>
-    <h3>AI 基础设施</h3>
-    <p>推理系统、算子优化、模型部署与工程实践。</p>
-  </a>
-  <a class="wiki-card" href="/collections/0.raw/zhihu/体系结构/">
-    <span class="wiki-card__kicker">ARCHITECTURE</span>
-    <h3>计算机体系结构</h3>
-    <p>CPU / GPU 微架构、缓存、内存系统与性能分析。</p>
-  </a>
-  <a class="wiki-card" href="/collections/0.raw/zhihu/编程向/">
-    <span class="wiki-card__kicker">PROGRAMMING</span>
-    <h3>编程与工具</h3>
-    <p>语言、编译器、调试工具与日常开发经验。</p>
-  </a>
-  <a class="wiki-card" href="/collections/0.raw/papers/">
-    <span class="wiki-card__kicker">PAPERS</span>
-    <h3>论文速读</h3>
-    <p>系统、AI 与体系结构方向的新论文和翻译。</p>
-  </a>
+  <div class="wiki-card">
+    <span class="wiki-card__kicker">BROWSE</span>
+    <h3>目录浏览</h3>
+    <p>按原始文件夹结构展开，保留每篇文档的独立 URL。</p>
+  </div>
+  <div class="wiki-card">
+    <span class="wiki-card__kicker">SEARCH</span>
+    <h3>全文搜索</h3>
+    <p>在顶部搜索框定位标题、正文和标签。</p>
+  </div>
+  <div class="wiki-card">
+    <span class="wiki-card__kicker">GRAPH</span>
+    <h3>关系图谱</h3>
+    <p>通过双向链接查看文档之间的关联。</p>
+  </div>
+  <div class="wiki-card">
+    <span class="wiki-card__kicker">MATH</span>
+    <h3>公式渲染</h3>
+    <p>行内与块级数学公式由 KaTeX 渲染。</p>
+  </div>
 </div>
 
 在左侧「探索」中按原始目录树浏览，或使用顶部搜索定位内容。每篇文档都保留独立 URL、代码高亮、关系图谱与反向链接。

@@ -48,7 +48,11 @@ npm install
 构建并本地化静态资源：
 
 ```bash
+# 默认 baseUrl 为 localhost:8090
 npm run build:local
+
+# 部署时指定站点域名
+HEXWIKI_BASE_URL=wiki.example.com npm run build:local
 ```
 
 启动预览：
@@ -67,9 +71,15 @@ npx quartz build --serve
 
 仓库只保留站点代码和首页模板，不提交知识库正文数据。
 
-`content/collections/` 是从本地 Hexo 项目导入的 Markdown 文档，已在 `.gitignore` 中排除；`public/` 和 `node_modules/` 同样不提交。
+`content/collections/` 是外部 Markdown 数据，已在 `.gitignore` 中排除；`public/` 和 `node_modules/` 同样不提交。
 
-图片通过 `public/images` 符号链接指向本地 Hexo 的 `source/images`，因此仓库中不包含图片资源。重新构建后，`scripts/localize-assets.mjs` 会自动恢复该链接。
+图片是可选的外部资源。构建时通过环境变量指定：
+
+```bash
+HEXWIKI_IMAGES_DIR=/path/to/images npm run build:local
+```
+
+也可以把图片树放在 `static/images/`。`scripts/localize-assets.mjs` 会在 `public/images` 创建链接；没有图片时会跳过，不影响构建。
 
 ## 配置说明
 

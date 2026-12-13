@@ -6,7 +6,7 @@ configuration:
   prefetch: viewport
   analytics: null
   locale: zh-CN
-  baseUrl: 192.168.10.17:8090
+  baseUrl: localhost:8090
   ignorePatterns:
   - private
   - templates
